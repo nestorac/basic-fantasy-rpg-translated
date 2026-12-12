@@ -1,0 +1,1011 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2026-12-12 19:16+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title #
+#: spellcaster/spellcaster_options.en.md:1
+#, fuzzy, markdown-text, no-wrap
+msgid "Spellcaster Options"
+msgstr "Opciones de Conjuradores"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:4
+#, fuzzy, markdown-text
+msgid "A Basic Fantasy Role-Playing Supplement"
+msgstr "Un suplemento de Basic Fantasy Role-Playing"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:6
+#, fuzzy, markdown-text, no-wrap
+msgid "**Release 6**\n"
+msgstr "**Release 6**\n"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:8
+#, fuzzy, markdown-text
+msgid "Copyright © 2012-2025 Tom Hoyt, Chris Gonnerman, and Contributors"
+msgstr "Copyright © 2012-2025 Tom Hoyt, Chris Gonnerman y colaboradores"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:10
+#, fuzzy, markdown-text
+msgid "All Rights Reserved – CC BY-SA"
+msgstr "Todos los derechos reservados – CC BY-SA"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:12
+#, fuzzy, markdown-text
+msgid "[www.basicfantasy.org](https://www.basicfantasy.org)"
+msgstr "[www.basicfantasy.org](https://www.basicfantasy.org)"
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:15
+#, fuzzy, markdown-text, no-wrap
+msgid "Introduction"
+msgstr "Introducción"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:18
+#, fuzzy, markdown-text
+msgid ""
+"This supplement provides many options for spell-using characters, and is "
+"designed for use with the Basic Fantasy RPG Core Rules, available as a free "
+"download at the website."
+msgstr ""
+"Este suplemento ofrece muchas opciones para personajes que usan hechizos y "
+"está diseñado para usarse con las Reglas Básicas de Basic Fantasy RPG, "
+"disponibles como descarga gratuita en la web."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:20
+#, fuzzy, markdown-text
+msgid ""
+"These optional rules are presented in an ala carte format for the GM to pick "
+"and choose from to suit the needs and flavor of the campaign. This "
+"supplement specifically avoids options which are the focus of other "
+"supplements such as 0-level spells (cantrips) or Magic-User subclasses."
+msgstr ""
+"Estas reglas opcionales se presentan en formato à la carte para que el DJ "
+"elija las que mejor se adapten a las necesidades y al tono de la "
+"campaña. Este suplemento evita deliberadamente opciones que son el foco de "
+"otros suplementos, como los hechizos de nivel 0 (cantrips) o las subclases "
+"de Usuario de Magia."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:22
+#, fuzzy, markdown-text
+msgid ""
+"Also note, previous versions of this supplement were called Magic-User "
+"Options, but this release includes some features that are relevant to "
+"Clerical spell-casting as well."
+msgstr ""
+"También hay que señalar que versiones anteriores de este suplemento se "
+"llamaban *Magic-User Options*, pero esta edición incluye algunas "
+"características relevantes también para el lanzamiento de hechizos "
+"clericales."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:23
+#, fuzzy, markdown-text, no-wrap
+msgid "Contents"
+msgstr "Contenido"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Alternate Magic-User Experience (1)"
+msgstr "Experiencia alternativa de Usuario de Magia (1)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Added Spell Variety (1)"
+msgstr "Mayor variedad de hechizos (1)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Arcane Bolts (1)"
+msgstr "Proyectiles arcanos (1)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Arcane Daggers (2)"
+msgstr "Dagas arcanas (2)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Arcane Blast (2)"
+msgstr "Explosión arcana (2)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Arcane Dart (2)"
+msgstr "Dardo arcano (2)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Armor Options (2)"
+msgstr "Opciones de armadura (2)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Spell Failure (2)"
+msgstr "Fallo de hechizo (2)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Light Armor (2)"
+msgstr "Armadura ligera (2)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Special Armor (3)"
+msgstr "Armadura especial (3)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Bonus Spells (3)"
+msgstr "Hechizos adicionales (3)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Bonus Slots (3)"
+msgstr "Espacios adicionales (3)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Improved Memorization (3)"
+msgstr "Memorización mejorada (3)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Optional Spell Casting Mechanics (3)"
+msgstr "Mecánicas opcionales de lanzamiento de hechizos (3)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Liberal Casting (3)"
+msgstr "Lanzamiento liberal (3)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Cast at Will (4)"
+msgstr "Lanzar a voluntad (4)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Slot Demotion (4)"
+msgstr "Degradación de espacios (4)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Cheap Spell Transcription (4)"
+msgstr "Transcripción barata de hechizos (4)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Flavor (4)"
+msgstr "Sabor (4)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Free Cantrip Use (4)"
+msgstr "Uso gratuito de cantrips (4)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Detect Magic Ability (4)"
+msgstr "Habilidad de Detectar Magia (4)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Inherent Detect Magic (4)"
+msgstr "Detectar Magia inherente (4)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Inherent Read Magic (4)"
+msgstr "Leer Magia inherente (4)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Weapon Options (5)"
+msgstr "Opciones de armas (5)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Light Weapons (5)"
+msgstr "Armas ligeras (5)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Simple Weapons (5)"
+msgstr "Armas simples (5)"
+
+#. type: Bullet: '- '
+#: spellcaster/spellcaster_options.en.md:52
+#, fuzzy, markdown-text
+msgid "Playing Without Optional Rules (5)"
+msgstr "Jugar sin reglas opcionales (5)"
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:53
+#, fuzzy, markdown-text, no-wrap
+msgid "Alternate Magic-User Experience"
+msgstr "Experiencia alternativa de Usuario de Magia"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:56
+#, fuzzy, markdown-text
+msgid ""
+"To shorten the time a Magic-User spends at low levels, the following "
+"alternate experience table can be used. It makes second through fourth "
+"levels easier to gain, but from fifth level on the experience points "
+"required are the same as in the Core Rules."
+msgstr ""
+"Para acortar el tiempo que un Usuario de Magia pasa en niveles bajos, se "
+"puede usar la siguiente tabla de experiencia alternativa. Facilita alcanzar "
+"los niveles segundo a cuarto, pero a partir del quinto nivel los puntos de "
+"experiencia requeridos son los mismos que en las Reglas Básicas."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:65
+#, fuzzy, markdown-text
+msgid ""
+"| | | | Spells | | | | --- | --- | --- | --- | --- | --- | | Level | "
+"Exp. Points | Hit Dice | 1 | 2 | 3 | | 1 | 0 | 1d4 | 1 | - | - | | 2 | 1,500 "
+"| 2d4 | 2 | - | - | | 3 | 4,000 | 3d4 | 2 | 1 | - | | 4 | 9,000 | 4d4 | 2 | "
+"2 | - | | 5 | 20,000 | 5d4 | 2 | 2 | 1 |"
+msgstr ""
+"| | | | Hechizos | | | | --- | --- | --- | --- | --- | --- | | Nivel | "
+"Puntos de exp. | Dados de golpe | 1 | 2 | 3 | | 1 | 0 | 1d4 | 1 | - | - | | "
+"2 | 1.500 | 2d4 | 2 | - | - | | 3 | 4.000 | 3d4 | 2 | 1 | - | | 4 | 9.000 | "
+"4d4 | 2 | 2 | - | | 5 | 20.000 | 5d4 | 2 | 2 | 1 |"
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:66
+#, fuzzy, markdown-text, no-wrap
+msgid "Added Spell Variety"
+msgstr "Mayor variedad de hechizos"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:69
+#, fuzzy, markdown-text
+msgid ""
+"The GM may want to create a grimoire of spells for the campaign that "
+"incorporates the Core Rules spells and spells from other supplements which "
+"seem appropriate. If beginning magicians roll for spells, the GM will need "
+"to make lists to roll on."
+msgstr ""
+"El DJ puede querer crear un grimorio de hechizos para la campaña que "
+"incorpore los hechizos de las Reglas Básicas y hechizos de otros suplementos "
+"que parezcan apropiados. Si los magos principiantes tiran para determinar "
+"hechizos, el DJ tendrá que preparar listas sobre las que tirar."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:70
+#, fuzzy, markdown-text, no-wrap
+msgid "Arcane Bolts"
+msgstr "Proyectiles arcanos"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:73
+#, fuzzy, markdown-text
+msgid ""
+"Some GMs believe that Magic-User characters are too weak at low levels or "
+"when all spells have been exhausted. Statistics do not support this (as "
+"explained in several posts on the Basic Fantasy RPG blog); however, it is "
+"also true that some GMs and players enjoy campaigns where Magic-Users can "
+"use minor magic to perform attacks instead of resorting to \"ordinary\" "
+"weapons. Several different versions of this \"arcane bolt\" attack are "
+"suggested below; in general, the GM should choose just one for their "
+"campaign, though if Magic-User subclasses are included the GM may wish to "
+"make a separate selection for each. In general, any of these optional "
+"attacks is enacted by the Magic-User pointing at the intended target and "
+"possibly speaking a magic word or phrase."
+msgstr ""
+"Algunos DJ creen que los personajes Usuario de Magia son demasiado débiles "
+"en niveles bajos o cuando se les han acabado todos los hechizos. Las "
+"estadísticas no apoyan esto (como se explica en varias entradas del blog de "
+"Basic Fantasy RPG); sin embargo, también es cierto que algunos DJ y "
+"jugadores disfrutan de campañas en las que los Usuarios de Magia pueden usar "
+"magia menor para realizar ataques en lugar de recurrir a armas "
+"“ordinarias”. A continuación se sugieren varias versiones diferentes de este "
+"ataque de “proyectil arcano”; en general, el DJ debería elegir solo una para "
+"su campaña, aunque si se incluyen subclases de Usuario de Magia el DJ puede "
+"querer hacer una selección distinta para cada una. En general, cualquiera de "
+"estos ataques opcionales se realiza con el Usuario de Magia apuntando al "
+"objetivo deseado y posiblemente pronunciando una palabra o frase mágica."
+
+#. type: Title ###
+#: spellcaster/spellcaster_options.en.md:74
+#, fuzzy, markdown-text, no-wrap
+msgid "Arcane Dagger"
+msgstr "Daga arcana"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:77
+#, fuzzy, markdown-text
+msgid ""
+"An arcane dagger is a glowing, blade-like shard of magical energy. It is "
+"treated as a normal missile weapon, with an attack roll against the target's "
+"normal AC. The Magic-User adds their normal Attack Bonus (AB) as well as any "
+"Intelligence bonus and applies normal adjustments for range (short 10', "
+"medium 20', long 30'). On a successful hit the arcane dagger inflicts 1d4 "
+"points of damage. At first level the arcane dagger is treated as being "
+"equivalent to an ordinary weapon, and is thus unable to hit creatures that "
+"are only hit by silver or magical weapons. At 4th level the Magic-User "
+"becomes able to harm creatures normally hit only by silver weapons, and at "
+"8th level the Magic-User can also hit creatures normally affected only by "
+"magical weapons. At 12th level all ranges are doubled. This attack can "
+"affect inanimate objects. An arcane dagger disappears after being used; no "
+"debris is left behind."
+msgstr ""
+"Una daga arcana es un fragmento brillante con forma de hoja de energía "
+"mágica. Se trata como un arma de proyectil normal, con una tirada de ataque "
+"contra la CA normal del objetivo. El Usuario de Magia añade su bonificación "
+"de ataque normal (BA) así como cualquier bonificación de Inteligencia y "
+"aplica los ajustes normales por alcance (corto 10', medio 20', largo "
+"30'). Con un impacto exitoso la daga arcana inflige 1d4 puntos de daño. En "
+"el primer nivel la daga arcana se trata como equivalente a un arma ordinaria "
+"y, por tanto, no puede herir a criaturas que solo sean afectadas por armas "
+"de plata o mágicas. En el nivel 4 el Usuario de Magia puede dañar a "
+"criaturas normalmente solo afectadas por armas de plata, y en el nivel 8 "
+"también puede herir a criaturas normalmente solo afectadas por armas "
+"mágicas. En el nivel 12 todos los alcances se duplican. Este ataque puede "
+"afectar a objetos inanimados. Una daga arcana desaparece después de usarse; "
+"no queda rastro."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:78
+#, fuzzy, markdown-text, no-wrap
+msgid "Arcane Blast"
+msgstr "Explosión arcana"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:81
+#, fuzzy, markdown-text
+msgid ""
+"This is a bolt of raw magic with a range of 30 feet which inflicts 1d4 "
+"points of damage. No roll is required to launch an arcane blast, but the "
+"target may save vs. Death Ray to avoid all damage. Since it is pure magic, "
+"it will affect creatures which are only affected by magical weapons, but "
+"like a magic missile it does not affect inanimate objects. At 6th level the "
+"damage is increased to 2d4, and at 12th level the range increases to 60 "
+"feet."
+msgstr ""
+"Es un rayo de magia pura con un alcance de 30 pies que inflige 1d4 puntos de "
+"daño. No se requiere tirada para lanzar una explosión arcana, pero el "
+"objetivo puede tirar salvación contra Rayo de Muerte para evitar todo el "
+"daño. Como es magia pura, afecta a criaturas que solo son afectadas por "
+"armas mágicas, pero al igual que el misil mágico no afecta a objetos "
+"inanimados. En el nivel 6 el daño aumenta a 2d4, y en el nivel 12 el alcance "
+"aumenta a 60 pies."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:82
+#, fuzzy, markdown-text, no-wrap
+msgid "Arcane Dart"
+msgstr "Dardo arcano"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:85
+#, fuzzy, markdown-text
+msgid ""
+"An arcane dart is launched by a Magic-User using an ability roll, as "
+"explained in the Ability Rolls section of the Basic Fantasy RPG Core "
+"Rules. For convenience the relevant table is given below. If the GM does not "
+"use the Ability Roll mechanic for other purposes, it may not be appropriate "
+"to use this version in the campaign."
+msgstr ""
+"Un dardo arcano se lanza con una tirada de característica, como se explica "
+"en la sección de Tiradas de Característica de las Reglas Básicas de Basic "
+"Fantasy RPG. Para comodidad se da a continuación la tabla relevante. Si el "
+"DJ no usa la mecánica de Tirada de Característica para otros propósitos, "
+"puede que no sea apropiado usar esta versión en la campaña."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:87
+#, fuzzy, markdown-text
+msgid ""
+"To launch an arcane dart the Magic-User must make an ability roll using "
+"Intelligence on the table below; the player (or GM) rolls 1d20 and adds the "
+"ability bonus for Intelligence. If the result is equal to or greater than "
+"the number given on the table, the attack is successful and the bolt "
+"hits. This attack has a range of 30 feet and inflicts 1d4 points of damage; "
+"it affects creatures only affected by magical weapons, but not inanimate "
+"objects, much like the spell magic missile. At 9th level the range increases "
+"to 60 feet."
+msgstr ""
+"Para lanzar un dardo arcano el Usuario de Magia debe hacer una tirada de "
+"característica usando Inteligencia en la tabla de abajo; el jugador (o el "
+"DJ) tira 1d20 y añade la bonificación de Inteligencia. Si el resultado es "
+"igual o mayor que el número indicado en la tabla, el ataque tiene éxito y el "
+"proyectil impacta. Este ataque tiene un alcance de 30 pies e inflige 1d4 "
+"puntos de daño; afecta a criaturas solo afectadas por armas mágicas, pero no "
+"a objetos inanimados, de forma similar al hechizo misil mágico. En el nivel "
+"9 el alcance aumenta a 60 pies."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:101
+#, fuzzy, markdown-text
+msgid ""
+"| Level | Target | | --- | --- | | 1 | 17 | | 2-3 | 16 | | 4-5 | 15 | | 6-7 "
+"| 14 | | 8-9 | 13 | | 10-11 | 12 | | 12-13 | 11 | | 14-15 | 10 | | 16-17 | 9 "
+"| | 18-19 | 8 | | 20 | 7 |"
+msgstr ""
+"| Nivel | Objetivo | | --- | --- | | 1 | 17 | | 2-3 | 16 | | 4-5 | 15 | | "
+"6-7 | 14 | | 8-9 | 13 | | 10-11 | 12 | | 12-13 | 11 | | 14-15 | 10 | | 16-17 "
+"| 9 | | 18-19 | 8 | | 20 | 7 |"
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:102
+#, fuzzy, markdown-text, no-wrap
+msgid "Armor Options"
+msgstr "Opciones de armadura"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:105
+#, fuzzy, markdown-text
+msgid ""
+"Core Rules Reminder: Magic-Users are already able to wear armor, but cannot "
+"cast spells while doing so, as explained in the Weapons and Armor "
+"Restrictions section of the Core Rules. It might be a good idea for a "
+"magician to carry a suit of armor in some way and put it on after the day's "
+"spells are exhausted. This isn't technically a rules option, of course, but "
+"it is an option. The GM may choose to apply one or more of the following "
+"additional options if desired."
+msgstr ""
+"Recordatorio de las Reglas Básicas: Los Usuarios de Magia ya pueden llevar "
+"armadura, pero no pueden lanzar hechizos mientras la llevan, como se explica "
+"en la sección de Restricciones de Armas y Armadura de las Reglas "
+"Básicas. Puede ser una buena idea que un mago lleve un traje de armadura de "
+"alguna forma y se lo ponga después de agotar los hechizos del día. Esto no "
+"es técnicamente una opción de reglas, por supuesto, pero es una opción. El "
+"DJ puede elegir aplicar una o más de las siguientes opciones adicionales si "
+"lo desea."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:106
+#, fuzzy, markdown-text, no-wrap
+msgid "Spell Failure"
+msgstr "Fallo de hechizo"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:109
+#, fuzzy, markdown-text
+msgid ""
+"Magic-users can cast magic spells while wearing armor, however spell-casting "
+"in armor may cause the spell to fizzle. Whenever a Magic-User casts a spell "
+"in armor, roll 1d20. If the roll is equal to or higher than the armor's base "
+"AC, the spell is successful. Otherwise, the spell fails and the spell slot "
+"is expended."
+msgstr ""
+"Los usuarios de magia pueden lanzar hechizos mágicos mientras llevan "
+"armadura; sin embargo, lanzar hechizos con armadura puede hacer que el "
+"hechizo falle. Cada vez que un Usuario de Magia lance un hechizo con "
+"armadura, tira 1d20. Si el resultado es igual o superior a la CA base de la "
+"armadura, el hechizo tiene éxito. En caso contrario, el hechizo falla y se "
+"gasta el espacio de hechizo."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:110
+#, fuzzy, markdown-text, no-wrap
+msgid "Light Armor"
+msgstr "Armadura ligera"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:113
+#, fuzzy, markdown-text
+msgid ""
+"Simply put, Magic-Users can cast spells normally while wearing leather or "
+"any lighter armor."
+msgstr ""
+"En pocas palabras, los Usuarios de Magia pueden lanzar hechizos normalmente "
+"mientras llevan armadura de cuero o cualquier armadura más ligera."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:114
+#, fuzzy, markdown-text, no-wrap
+msgid "Special Armor"
+msgstr "Armadura especial"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:117
+#, fuzzy, markdown-text
+msgid ""
+"Magic-Users can cast spells normally while wearing any light or medium "
+"armor, up to and including chainmail, provided that the armor must be custom "
+"made to allow them a full range of motion or otherwise support spell "
+"casting."
+msgstr ""
+"Los Usuarios de Magia pueden lanzar hechizos normalmente mientras llevan "
+"cualquier armadura ligera o media, hasta e incluyendo cota de malla, siempre "
+"que la armadura haya sido hecha a medida para permitirles un rango completo "
+"de movimiento o apoyar de otro modo el lanzamiento de hechizos."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:119
+#, fuzzy, markdown-text
+msgid ""
+"The following table is for use with this option. Additional armor types from "
+"the Equipment Emporium have been included in case the GM is using that "
+"supplement as well."
+msgstr ""
+"La siguiente tabla es para usar con esta opción. Se han incluido tipos de "
+"armadura adicionales del Emporio de Equipo por si el DJ también usa ese "
+"suplemento."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:129
+#, fuzzy, markdown-text
+msgid ""
+"| Armor Type | Cost (gp) | Weight | AC | | --- | --- | --- | --- | | "
+"Magician's padded or quilted | 30 | 10 | 12 | | Magician's hide | 20 | 30 | "
+"13 | | Magician's leather | 40 | 15 | 13 | | Magician's studded leather | 60 "
+"| 25 | 14 | | Magician's ring mail | 50 | 30 | 14 | | Magician's brigandine "
+"| 160 | 30 | 15 | | Magician's chain mail | 120 | 40 | 15 |"
+msgstr ""
+"| Tipo de armadura | Coste (mo) | Peso | CA | | --- | --- | --- | --- | | "
+"Acolchada o guateada de mago | 30 | 10 | 12 | | Piel de mago | 20 | 30 | 13 "
+"| | Cuero de mago | 40 | 15 | 13 | | Cuero tachonado de mago | 60 | 25 | 14 "
+"| | Malla de anillos de mago | 50 | 30 | 14 | | Brigantina de mago | 160 | "
+"30 | 15 | | Cota de malla de mago | 120 | 40 | 15 |"
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:130
+#, fuzzy, markdown-text, no-wrap
+msgid "Bonus Spells"
+msgstr "Hechizos adicionales"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:133
+#, fuzzy, markdown-text
+msgid ""
+"Players often ask why Magic-Users don't seem to get any benefits from their "
+"Intelligence, and Clerics from their Wisdom. Options are provided below that "
+"will increase the power or flexibility of spellcasters based on these "
+"bonuses. Most of these rules can be applied equally well to either class (or "
+"to subclasses, if such are used in your game)."
+msgstr ""
+"Los jugadores a menudo preguntan por qué los Usuarios de Magia no parecen "
+"obtener beneficios de su Inteligencia, y los Clérigos de su Sabiduría. A "
+"continuación se ofrecen opciones que aumentarán el poder o la flexibilidad "
+"de los conjuradores basándose en estas bonificaciones. La mayoría de estas "
+"reglas pueden aplicarse igualmente bien a cualquiera de las dos clases (o a "
+"subclases, si se usan en tu partida)."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:134
+#, fuzzy, markdown-text, no-wrap
+msgid "Bonus Slots"
+msgstr "Espacios adicionales"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:137
+#, fuzzy, markdown-text
+msgid ""
+"With this rule, spellcasters gain additional spell slots (i.e. uses per day) "
+"based on their relevant ability bonus. This allows the character to prepare "
+"more spells of certain levels than usual. Characters may not prepare spells "
+"above the level they can cast, so even though a character with an 18 "
+"intelligence gets a second level spell as a bonus spell, he or she can't "
+"prepare second level spells until reaching third level. If the GM uses the "
+"optional 0-Level Spells supplement, then the cantrip column can also be "
+"used. Use the following table."
+msgstr ""
+"Con esta regla, los conjuradores obtienen espacios de hechizo adicionales "
+"(es decir, usos por día) basados en su bonificación de característica "
+"relevante. Esto permite al personaje preparar más hechizos de ciertos "
+"niveles de lo habitual. Los personajes no pueden preparar hechizos por "
+"encima del nivel que pueden lanzar, así que aunque un personaje con "
+"Inteligencia 18 obtenga un hechizo de segundo nivel como hechizo adicional, "
+"no puede preparar hechizos de segundo nivel hasta alcanzar el tercer "
+"nivel. Si el DJ usa el suplemento opcional de Hechizos de Nivel 0, también "
+"se puede usar la columna de cantrips. Usa la siguiente tabla."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:145
+#, fuzzy, markdown-text
+msgid ""
+"| Intelligence | Bonus Spells | Bonus Cantrips | | --- | --- | --- | | 9-11 "
+"| No bonus spells | 0 | | 12 | No bonus spells | +1 | | 13-15 | 1 x 1st "
+"level spell | +1 | | 16-17 | 2 x 1st level spells | +2 | | 18 | 2 x 1st, 1 x "
+"2nd level spells | +3 |"
+msgstr ""
+"| Inteligencia | Hechizos adicionales | Cantrips adicionales | | --- | --- | "
+"--- | | 9-11 | Sin hechizos adicionales | 0 | | 12 | Sin hechizos "
+"adicionales | +1 | | 13-15 | 1 × hechizo de 1.º nivel | +1 | | 16-17 | 2 × "
+"hechizos de 1.º nivel | +2 | | 18 | 2 × de 1.º, 1 × de 2.º nivel | +3 |"
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:146
+#, fuzzy, markdown-text, no-wrap
+msgid "Improved Memorization"
+msgstr "Memorización mejorada"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:149
+#, fuzzy, markdown-text
+msgid ""
+"This option only works in combination with the Liberal Casting option. In "
+"this option, the spellcaster with a relevant ability bonus is permitted to "
+"memorize more spells than the number given for their class and level. The "
+"spellcaster can memorize one additional spell of each level he or she can "
+"cast for each point of ability bonus. Thus, a fifth level Magic-User with an "
+"Intelligence of 16 (+2) can memorize 4 first level, 4 second level, and 3 "
+"third level spells. Of course, a Magic-User must first learn these "
+"additional spells and add them to his or her spellbook, and just as "
+"obviously, Clerics using this rule have no such restriction."
+msgstr ""
+"Esta opción solo funciona en combinación con la opción de Lanzamiento "
+"liberal. Con esta opción, el conjurador con una bonificación de "
+"característica relevante puede memorizar más hechizos que el número dado "
+"para su clase y nivel. El conjurador puede memorizar un hechizo adicional de "
+"cada nivel que puede lanzar por cada punto de bonificación de "
+"característica. Así, un Usuario de Magia de quinto nivel con Inteligencia 16 "
+"(+2) puede memorizar 4 hechizos de primer nivel, 4 de segundo nivel y 3 de "
+"tercer nivel. Por supuesto, un Usuario de Magia debe primero aprender estos "
+"hechizos adicionales y añadirlos a su libro de hechizos, y obviamente los "
+"Clérigos que usen esta regla no tienen tal restricción."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:150
+#, fuzzy, markdown-text, no-wrap
+msgid "Optional Spell Casting Mechanics"
+msgstr "Mecánicas opcionales de lanzamiento de hechizos"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:153
+#, fuzzy, markdown-text
+msgid ""
+"Many Game Masters wish to allow player character magic-users (and possibly "
+"clerics, as well) to cast a broader variety of spells. It is possible to "
+"increase the variety of spells a spellcaster can use per day in a variety of "
+"ways, as follows:"
+msgstr ""
+"Muchos Directores de Juego desean permitir a los usuarios de magia de los "
+"jugadores (y posiblemente también a los clérigos) lanzar una mayor variedad "
+"de hechizos. Es posible aumentar la variedad de hechizos que un conjurador "
+"puede usar por día de varias formas, como sigue:"
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:154
+#, fuzzy, markdown-text, no-wrap
+msgid "Liberal Casting"
+msgstr "Lanzamiento liberal"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:157
+#, fuzzy, markdown-text
+msgid ""
+"In this system, spellcasters must memorize spells in order to use them. This "
+"should not be confused with preparing a spell, as found in the Core Rules; "
+"in this system, a memorized spell is not lost when it is cast."
+msgstr ""
+"En este sistema, los conjuradores deben memorizar hechizos para poder "
+"usarlos. Esto no debe confundirse con preparar un hechizo, como se encuentra "
+"en las Reglas Básicas; en este sistema, un hechizo memorizado no se pierde "
+"cuando se lanza."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:159
+#, fuzzy, markdown-text
+msgid ""
+"The number of spells the caster may use per day is used in this system as "
+"both the number of spells that can be memorized, and the number that can be "
+"cast. However, the two functions are separated."
+msgstr ""
+"El número de hechizos que el lanzador puede usar por día se usa en este "
+"sistema tanto como el número de hechizos que se pueden memorizar como el "
+"número que se pueden lanzar. Sin embargo, las dos funciones están separadas."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:161
+#, fuzzy, markdown-text
+msgid ""
+"An example is probably the easiest way to explain this system. Consider a "
+"second level magic-user with sleep, charm person, and shield in his or her "
+"spellbook. A second level magic-user can memorize two spells per day; let's "
+"say he or she chooses to memorize sleep and shield. The magic-user may then "
+"cast sleep twice, or shield twice, or each spell one time per day."
+msgstr ""
+"Un ejemplo es probablemente la forma más fácil de explicar este "
+"sistema. Considera un usuario de magia de segundo nivel con *sueño*, "
+"*hechizar persona* y *escudo* en su libro de hechizos. Un usuario de magia "
+"de segundo nivel puede memorizar dos hechizos por día; digamos que elige "
+"memorizar *sueño* y *escudo*. El usuario de magia puede entonces lanzar "
+"*sueño* dos veces, o *escudo* dos veces, o cada hechizo una vez al día."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:163
+#, fuzzy, markdown-text
+msgid ""
+"If this rule is used, memorized spells are retained from day to day "
+"automatically, with the power to cast them being restored at the usual time "
+"(after the spellcaster has slept at least the minimum required time). If the "
+"spellcaster is reduced to zero hit points but lives (i.e. the GM is using "
+"one of the optional death rules as given in the Core Rules), the power to "
+"cast spells (sometimes called the \"available slots\") is lost for the day, "
+"but memorized spells remain memorized."
+msgstr ""
+"Si se usa esta regla, los hechizos memorizados se conservan de un día para "
+"otro automáticamente, y el poder de lanzarlos se restaura en el momento "
+"habitual (después de que el conjurador haya dormido al menos el tiempo "
+"mínimo requerido). Si el conjurador se reduce a cero puntos de golpe pero "
+"sobrevive (es decir, el DJ está usando una de las reglas opcionales de "
+"muerte dadas en las Reglas Básicas), el poder de lanzar hechizos (a veces "
+"llamado los “espacios disponibles”) se pierde durante el día, pero los "
+"hechizos memorizados siguen memorizados."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:165
+#, fuzzy, markdown-text
+msgid ""
+"Changing memorized spells requires the use of the Magic-User's spell book, "
+"or the Cleric's holy symbol, as appropriate to the class. The character must "
+"also spend one turn per level of the spell to be changed to impress the "
+"knowledge into his or her mind, whether by study or by prayer."
+msgstr ""
+"Cambiar los hechizos memorizados requiere el uso del libro de hechizos del "
+"Usuario de Magia o del símbolo sagrado del Clérigo, según corresponda a la "
+"clase. El personaje también debe gastar un turno por nivel del hechizo a "
+"cambiar para grabar el conocimiento en su mente, ya sea mediante estudio o "
+"mediante oración."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:167
+#, fuzzy, markdown-text
+msgid ""
+"This rule makes the spellcaster more powerful, but only moderately, and is "
+"particularly helpful in getting clerics to cast something other than cure "
+"light wounds."
+msgstr ""
+"Esta regla hace al conjurador más poderoso, pero solo moderadamente, y es "
+"particularmente útil para conseguir que los clérigos lancen algo distinto de "
+"*curar heridas leves*."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:168
+#, fuzzy, markdown-text, no-wrap
+msgid "Cast at Will"
+msgstr "Lanzar a voluntad"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:171
+#, fuzzy, markdown-text
+msgid ""
+"This system is simpler, and more powerful. Under this rule, a spellcaster "
+"may employ any spell he or she knows (i.e. has in his or her spellbook), so "
+"long as the caster has an available slot of the correct level. Cast at will "
+"is sometimes called \"free casting.\""
+msgstr ""
+"Este sistema es más simple y más poderoso. Bajo esta regla, un conjurador "
+"puede emplear cualquier hechizo que conozca (es decir, que tenga en su libro "
+"de hechizos), siempre que el lanzador tenga un espacio disponible del nivel "
+"correcto. Lanzar a voluntad a veces se llama “lanzamiento libre”."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:173
+#, fuzzy, markdown-text
+msgid ""
+"This rule makes the spellcaster much more powerful than usual, and should be "
+"applied with care. It is known to be less troublesome when applied to "
+"Clerics, as they do not have as many offensive spells."
+msgstr ""
+"Esta regla hace al conjurador mucho más poderoso de lo habitual y debe "
+"aplicarse con cuidado. Se sabe que es menos problemática cuando se aplica a "
+"Clérigos, ya que no tienen tantos hechizos ofensivos."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:174
+#, fuzzy, markdown-text, no-wrap
+msgid "Slot Demotion"
+msgstr "Degradación de espacios"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:177
+#, fuzzy, markdown-text
+msgid ""
+"This rule may be applied to either the Liberal Casting or Cast at Will rules "
+"given above as an additional enhancement. Slot demotion allows a spell "
+"caster to use a higher level available slot to cast a lower level "
+"spell. This grants no particular bonus; casting magic missile with a 3rd "
+"level slot, for instance, neither makes the spell more powerful nor gives "
+"the caster any \"change\" back."
+msgstr ""
+"Esta regla puede aplicarse tanto a las reglas de Lanzamiento liberal como a "
+"las de Lanzar a voluntad dadas arriba como una mejora adicional. La "
+"degradación de espacios permite a un lanzador de hechizos usar un espacio "
+"disponible de nivel superior para lanzar un hechizo de nivel inferior. Esto "
+"no otorga ninguna bonificación particular; lanzar *misil mágico* con un "
+"espacio de 3.º nivel, por ejemplo, ni hace el hechizo más poderoso ni da al "
+"lanzador ningún “cambio” de vuelta."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:179
+#, fuzzy, markdown-text
+msgid ""
+"However, even with this limitation, this rule makes spell casters more "
+"powerful. A fifth level magic-user casting magic missile five times is quite "
+"a bit more powerful than one who can only cast it twice. Addition of bonus "
+"slots only compounds this increase in power."
+msgstr ""
+"Sin embargo, incluso con esta limitación, esta regla hace a los lanzadores "
+"de hechizos más poderosos. Un usuario de magia de quinto nivel lanzando "
+"*misil mágico* cinco veces es bastante más poderoso que uno que solo pueda "
+"lanzarlo dos veces. La adición de espacios adicionales solo multiplica este "
+"aumento de poder."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:180
+#, fuzzy, markdown-text, no-wrap
+msgid "Cheap Spell Transcription"
+msgstr "Transcripción barata de hechizos"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:183
+#, fuzzy, markdown-text
+msgid ""
+"The GM may wish to eliminate the 500gp per spell level cost to transcribe a "
+"spell into a spellbook. In a low-treasure game, this can be a serious aid to "
+"a magic-user. They would still have to find these spells, of course, "
+"possibly paying a hefty sum to another magician for access to the spell."
+msgstr ""
+"El DJ puede desear eliminar el coste de 500 mo por nivel de hechizo para "
+"transcribir un hechizo a un libro de hechizos. En una partida de poco "
+"tesoro, esto puede ser una ayuda seria para un usuario de magia. Aun así "
+"tendrían que encontrar estos hechizos, por supuesto, posiblemente pagando "
+"una suma considerable a otro mago por el acceso al hechizo."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:184
+#, fuzzy, markdown-text, no-wrap
+msgid "Flavor"
+msgstr "Sabor"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:187
+#, fuzzy, markdown-text
+msgid ""
+"Magic should reflect the magician's personality. The player chooses visual, "
+"auditory, and / or odiferous effects for his spells, though this has no "
+"effect on the spell's actual effect in the game. So, one magician's spells "
+"might all have a purple aura while another's might all crackle when "
+"cast. This option has no effect in terms of the rules, but it's a good "
+"dramatic effect that can make playing a magician more fun. It can also be "
+"used as a form of signature."
+msgstr ""
+"La magia debería reflejar la personalidad del mago. El jugador elige efectos "
+"visuales, auditivos y/o olfativos para sus hechizos, aunque esto no tiene "
+"efecto sobre el efecto real del hechizo en el juego. Así, los hechizos de un "
+"mago podrían tener todos un aura púrpura mientras que los de otro podrían "
+"chisporrotear al lanzarse. Esta opción no tiene efecto en términos de "
+"reglas, pero es un buen efecto dramático que puede hacer más divertido jugar "
+"con un mago. También puede usarse como una forma de firma."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:188
+#, fuzzy, markdown-text, no-wrap
+msgid "Free Cantrip Use"
+msgstr "Uso gratuito de cantrips"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:191
+#, fuzzy, markdown-text
+msgid ""
+"For GMs who also use the 0-Level Spells supplement, this allows magicians "
+"free, unlimited use of cantrips. These are minor spells with very little "
+"real effect in game terms, but they add a magical flavor to the Magic-User "
+"and the game. This could also be done on a limited basis, allowing a "
+"magician free use of only one or two cantrips, for example."
+msgstr ""
+"Para DJ que también usen el suplemento de Hechizos de Nivel 0, esto permite "
+"a los magos el uso gratuito e ilimitado de cantrips. Estos son hechizos "
+"menores con muy poco efecto real en términos de juego, pero añaden un sabor "
+"mágico al Usuario de Magia y a la partida. Esto también podría hacerse de "
+"forma limitada, permitiendo a un mago el uso gratuito de solo uno o dos "
+"cantrips, por ejemplo."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:192
+#, fuzzy, markdown-text, no-wrap
+msgid "Detect Magic Ability"
+msgstr "Habilidad de Detectar Magia"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:195
+#, fuzzy, markdown-text
+msgid ""
+"This ability allows a Magic-User to detect arcane magic (i.e. magic created "
+"by a Magic-User) by touch and close examination on a successful roll of 1-2 "
+"on 1d6, adjusted by the Intelligence bonus of the character (1-3 on 1d6 at "
+"+1, 1-4 on 1d6 at +2, 1-5 on 1d6 at +3). Clerics can likewise sense clerical "
+"magic with a similar roll, using their bonus for Wisdom to adjust the die "
+"roll. At 9th level they gain the ability to detect the other kind of magic "
+"on a 1 on 1d8, adjusted in the same way as above."
+msgstr ""
+"Esta habilidad permite a un Usuario de Magia detectar magia arcana (es "
+"decir, magia creada por un Usuario de Magia) mediante el tacto y un examen "
+"cercano con una tirada exitosa de 1-2 en 1d6, ajustada por la bonificación "
+"de Inteligencia del personaje (1-3 en 1d6 con +1, 1-4 en 1d6 con +2, 1-5 en "
+"1d6 con +3). Los Clérigos pueden del mismo modo percibir magia clerical con "
+"una tirada similar, usando su bonificación de Sabiduría para ajustar la "
+"tirada del dado. En el nivel 9 obtienen la capacidad de detectar el otro "
+"tipo de magia con un 1 en 1d8, ajustado de la misma forma que arriba."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:196
+#, fuzzy, markdown-text, no-wrap
+msgid "Inherent Detect Magic"
+msgstr "Detectar Magia inherente"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:199
+#, fuzzy, markdown-text
+msgid ""
+"Magic-User can detect magic in anything they touch. Magical items or "
+"creatures feel warm, cause a tingling sensation, or have some other unusual "
+"tactile effect. The Magic-User learns nothing specific about the magic other "
+"than that it is present. At 11th level the character is able to detect magic "
+"by holding their hand or face within 1 foot of the item and examining it "
+"carefully."
+msgstr ""
+"El Usuario de Magia puede detectar magia en cualquier cosa que toque. Los "
+"objetos o criaturas mágicas se sienten calientes, provocan una sensación de "
+"hormigueo o tienen algún otro efecto táctil inusual. El Usuario de Magia no "
+"aprende nada específico sobre la magia aparte de que está presente. En el "
+"nivel 11 el personaje es capaz de detectar magia sosteniendo la mano o la "
+"cara a menos de 1 pie del objeto y examinándolo cuidadosamente."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:200
+#, fuzzy, markdown-text, no-wrap
+msgid "Inherent Read Magic"
+msgstr "Leer Magia inherente"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:203
+#, fuzzy, markdown-text
+msgid "This simply allows Magic-Users to read magic without a spell."
+msgstr ""
+"Esto simplemente permite a los Usuarios de Magia leer magia sin necesidad de "
+"un hechizo."
