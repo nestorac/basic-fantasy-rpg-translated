@@ -23,11 +23,17 @@ ES_HTML := $(WEB_DIR)/spellcaster_options.es.html
 EN_PDF_HTML := $(PDF_DIR)/spellcaster_options.en.html
 ES_PDF_HTML := $(PDF_DIR)/spellcaster_options.es.html
 
-# Pandoc options for HTML (shared)
-PANDOC_HTML_OPTS := --standalone \
+# Pandoc options for web HTML
+PANDOC_WEB_OPTS := --standalone \
 	--toc \
 	--toc-depth=2 \
 	--css=style.css
+
+# Pandoc options for PDF intermediate HTML (only print.css)
+PANDOC_PDF_HTML_OPTS := --standalone \
+	--toc \
+	--toc-depth=2 \
+	--css=print.css
 
 .PHONY: all pdf web clean dirs help
 
@@ -40,12 +46,12 @@ web: dirs $(EN_HTML) $(ES_HTML) $(WEB_DIR)/style.css $(WEB_DIR)/index.html
 dirs:
 	mkdir -p $(PDF_DIR) $(WEB_DIR)
 
-# Intermediate HTML for PDF (with print CSS)
+# Intermediate HTML for PDF (only print.css)
 $(EN_PDF_HTML): $(EN_MD) $(PDF_DIR)/print.css
-	pandoc $< -o $@ $(PANDOC_HTML_OPTS) --css=print.css --metadata title="Spellcaster Options" --metadata lang=en
+	pandoc $< -o $@ $(PANDOC_PDF_HTML_OPTS) --metadata title="Spellcaster Options" --metadata lang=en
 
 $(ES_PDF_HTML): $(ES_MD) $(PDF_DIR)/print.css
-	pandoc $< -o $@ $(PANDOC_HTML_OPTS) --css=print.css --metadata title="Opciones de Conjuradores" --metadata lang=es
+	pandoc $< -o $@ $(PANDOC_PDF_HTML_OPTS) --metadata title="Opciones de Conjuradores" --metadata lang=es
 
 # PDF via WeasyPrint (A4, 1cm margins, two columns)
 $(EN_PDF): $(EN_PDF_HTML)
@@ -56,10 +62,10 @@ $(ES_PDF): $(ES_PDF_HTML)
 
 # Web HTML targets
 $(EN_HTML): $(EN_MD) $(WEB_DIR)/style.css
-	pandoc $< -o $@ $(PANDOC_HTML_OPTS) --metadata title="Spellcaster Options" --metadata lang=en
+	pandoc $< -o $@ $(PANDOC_WEB_OPTS) --metadata title="Spellcaster Options" --metadata lang=en
 
 $(ES_HTML): $(ES_MD) $(WEB_DIR)/style.css
-	pandoc $< -o $@ $(PANDOC_HTML_OPTS) --metadata title="Opciones de Conjuradores" --metadata lang=es
+	pandoc $< -o $@ $(PANDOC_WEB_OPTS) --metadata title="Opciones de Conjuradores" --metadata lang=es
 
 # CSS for web version
 $(WEB_DIR)/style.css:
