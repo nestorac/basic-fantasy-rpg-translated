@@ -18,8 +18,17 @@ ES_PDF := $(PDF_DIR)/spellcaster_options.es.pdf
 EN_HTML := $(WEB_DIR)/spellcaster_options.en.html
 ES_HTML := $(WEB_DIR)/spellcaster_options.es.html
 
+# LaTeX header that allows longtable inside multicols by temporarily
+# exiting two-column mode for tables
+define LATEX_HEADER
+\\usepackage{multicol}
+\\usepackage{etoolbox}
+\\AtBeginEnvironment{longtable}{\\end{multicols}}
+\\AtEndEnvironment{longtable}{\\begin{multicols}{2}}
+endef
+export LATEX_HEADER
+
 # Pandoc options for PDF (A4, 1cm margins, two columns via multicol)
-# multicol avoids the longtable + twocolumn conflict
 PANDOC_PDF_OPTS := --pdf-engine=xelatex \
 	-V papersize=a4 \
 	-V geometry:margin=1cm \
@@ -27,7 +36,7 @@ PANDOC_PDF_OPTS := --pdf-engine=xelatex \
 	-V fontsize=10pt \
 	--toc \
 	--toc-depth=2 \
-	-V header-includes="\\usepackage{multicol}" \
+	-V header-includes="$$LATEX_HEADER" \
 	-V include-before="\\begin{multicols}{2}" \
 	-V include-after="\\end{multicols}"
 
