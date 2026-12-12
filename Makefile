@@ -18,12 +18,13 @@ ES_PDF := $(PDF_DIR)/spellcaster_options.es.pdf
 EN_HTML := $(WEB_DIR)/spellcaster_options.en.html
 ES_HTML := $(WEB_DIR)/spellcaster_options.es.html
 
-# Pandoc options
+# Pandoc options for PDF (A4, 1cm margins, two columns)
 PANDOC_PDF_OPTS := --pdf-engine=xelatex \
-	-V geometry:margin=1in \
+	-V papersize=a4 \
+	-V geometry:margin=1cm \
 	-V documentclass=article \
-	-V fontsize=11pt \
-	-V lang=en \
+	-V classoption=twocolumn \
+	-V fontsize=10pt \
 	--toc \
 	--toc-depth=2
 
