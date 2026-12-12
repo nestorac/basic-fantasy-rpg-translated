@@ -201,7 +201,7 @@ El Usuario de Magia puede detectar magia en cualquier cosa que toque. Los objeto
 
 Esto simplemente permite a los Usuarios de Magia leer magia sin necesidad de un hechizo.
 
-## Bonificación a la tirada de salvación
+Bonificación a la tirada de salvación
 
 Esta opción otorga a los Usuarios de Magia una bonificación a las tiradas de salvación contra magia igual a su bonificación de Inteligencia. Esto representa su mayor comprensión de la magia y su capacidad de predecir y por tanto evitar hechizos lanzados contra ellos. Como representa los efectos de un alto nivel de entrenamiento en magia, otras clases de personaje no deberían obtener esta bonificación, aunque a las subclases de Usuario de Magia se les puede permitir usarla también.
 
