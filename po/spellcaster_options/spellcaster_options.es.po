@@ -1,66 +1,61 @@
-# SOME DESCRIPTIVE TITLE
-# Copyright (C) YEAR Free Software Foundation, Inc.
+# Spanish translations for PACKAGE package
+# Copyright (C) 2026 Free Software Foundation, Inc.
 # This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Automatically generated, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-12-27 21:22+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"POT-Creation-Date: 2026-12-27 21:36+0100\n"
+"PO-Revision-Date: 2026-12-27 21:36+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. type: Title #
 #: spellcaster/spellcaster_options.en.md:1
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Spellcaster Options"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:4
-#, markdown-text
 msgid "A Basic Fantasy Role-Playing Supplement"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:6
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "**Release 6**\n"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:8
-#, markdown-text
 msgid "Copyright © 2012-2025 Tom Hoyt, Chris Gonnerman, and Contributors"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:10
-#, markdown-text
 msgid "All Rights Reserved – CC BY-SA"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:12
-#, markdown-text
 msgid "[www.basicfantasy.org](https://www.basicfantasy.org)"
 msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:15
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Introduction"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:18
-#, markdown-text
 msgid ""
 "This supplement provides many options for spell-using characters, and is "
 "designed for use with the Basic Fantasy RPG Core Rules, available as a free "
@@ -69,7 +64,6 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:20
-#, markdown-text
 msgid ""
 "These optional rules are presented in an ala carte format for the GM to pick "
 "and choose from to suit the needs and flavor of the campaign. This "
@@ -79,7 +73,6 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:22
-#, markdown-text
 msgid ""
 "Also note, previous versions of this supplement were called Magic-User "
 "Options, but this release includes some features that are relevant to "
@@ -88,181 +81,153 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:23
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Contents"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Alternate Magic-User Experience (1)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Added Spell Variety (1)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Arcane Bolts (1)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Arcane Daggers (2)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Arcane Blast (2)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Arcane Dart (2)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Armor Options (2)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Spell Failure (2)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Light Armor (2)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Special Armor (3)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Bonus Spells (3)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Bonus Slots (3)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Improved Memorization (3)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Optional Spell Casting Mechanics (3)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Liberal Casting (3)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Cast at Will (4)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Slot Demotion (4)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Cheap Spell Transcription (4)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Flavor (4)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Free Cantrip Use (4)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Detect Magic Ability (4)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Inherent Detect Magic (4)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Inherent Read Magic (4)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Weapon Options (5)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Light Weapons (5)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Simple Weapons (5)"
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:52
-#, markdown-text
 msgid "Playing Without Optional Rules (5)"
 msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:53
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Alternate Magic-User Experience"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:56
-#, markdown-text
 msgid ""
 "To shorten the time a Magic-User spends at low levels, the following "
 "alternate experience table can be used. It makes second through fourth "
@@ -272,7 +237,7 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:65
-#, markdown-text, no-wrap
+#, no-wrap
 msgid ""
 "|  |  |  | Spells |  |  |\n"
 "| --- | --- | --- | --- | --- | --- |\n"
@@ -286,13 +251,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:66
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Added Spell Variety"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:69
-#, markdown-text
 msgid ""
 "The GM may want to create a grimoire of spells for the campaign that "
 "incorporates the Core Rules spells and spells from other supplements which "
@@ -302,13 +266,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:70
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Arcane Bolts"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:73
-#, markdown-text
 msgid ""
 "Some GMs believe that Magic-User characters are too weak at low levels or "
 "when all spells have been exhausted. Statistics do not support this (as "
@@ -325,13 +288,12 @@ msgstr ""
 
 #. type: Title ###
 #: spellcaster/spellcaster_options.en.md:74
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Arcane Dagger"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:77
-#, markdown-text
 msgid ""
 "An arcane dagger is a glowing, blade-like shard of magical energy. It is "
 "treated as a normal missile weapon, with an attack roll against the target's "
@@ -350,57 +312,53 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:78
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Arcane Blast"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:81
-#, markdown-text
 msgid ""
 "This is a bolt of raw magic with a range of 30 feet which inflicts 1d4 "
 "points of damage. No roll is required to launch an arcane blast, but the "
 "target may save vs. Death Ray to avoid all damage. Since it is pure magic, "
 "it will affect creatures which are only affected by magical weapons, but "
 "like a magic missile it does not affect inanimate objects. At 6th level the "
-"damage is increased to 2d4, and at 12th level the range increases to 60 "
-"feet."
+"damage is increased to 2d4, and at 12th level the range increases to 60 feet."
 msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:82
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Arcane Dart"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:85
-#, markdown-text
 msgid ""
 "An arcane dart is launched by a Magic-User using an ability roll, as "
-"explained in the Ability Rolls section of the Basic Fantasy RPG Core "
-"Rules. For convenience the relevant table is given below. If the GM does not "
-"use the Ability Roll mechanic for other purposes, it may not be appropriate "
-"to use this version in the campaign."
+"explained in the Ability Rolls section of the Basic Fantasy RPG Core Rules. "
+"For convenience the relevant table is given below. If the GM does not use "
+"the Ability Roll mechanic for other purposes, it may not be appropriate to "
+"use this version in the campaign."
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:87
-#, markdown-text
 msgid ""
 "To launch an arcane dart the Magic-User must make an ability roll using "
 "Intelligence on the table below; the player (or GM) rolls 1d20 and adds the "
 "ability bonus for Intelligence. If the result is equal to or greater than "
-"the number given on the table, the attack is successful and the bolt "
-"hits. This attack has a range of 30 feet and inflicts 1d4 points of damage; "
-"it affects creatures only affected by magical weapons, but not inanimate "
+"the number given on the table, the attack is successful and the bolt hits. "
+"This attack has a range of 30 feet and inflicts 1d4 points of damage; it "
+"affects creatures only affected by magical weapons, but not inanimate "
 "objects, much like the spell magic missile. At 9th level the range increases "
 "to 60 feet."
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:101
-#, markdown-text, no-wrap
+#, no-wrap
 msgid ""
 "| Level | Target |\n"
 "| --- | --- |\n"
@@ -419,13 +377,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:102
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Armor Options"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:105
-#, markdown-text
 msgid ""
 "Core Rules Reminder: Magic-Users are already able to wear armor, but cannot "
 "cast spells while doing so, as explained in the Weapons and Armor "
@@ -438,13 +395,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:106
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Spell Failure"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:109
-#, markdown-text
 msgid ""
 "Magic-users can cast magic spells while wearing armor, however spell-casting "
 "in armor may cause the spell to fizzle. Whenever a Magic-User casts a spell "
@@ -455,13 +411,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:110
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Light Armor"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:113
-#, markdown-text
 msgid ""
 "Simply put, Magic-Users can cast spells normally while wearing leather or "
 "any lighter armor."
@@ -469,23 +424,20 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:114
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Special Armor"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:117
-#, markdown-text
 msgid ""
 "Magic-Users can cast spells normally while wearing any light or medium "
 "armor, up to and including chainmail, provided that the armor must be custom "
-"made to allow them a full range of motion or otherwise support spell "
-"casting."
+"made to allow them a full range of motion or otherwise support spell casting."
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:119
-#, markdown-text
 msgid ""
 "The following table is for use with this option. Additional armor types from "
 "the Equipment Emporium have been included in case the GM is using that "
@@ -494,7 +446,7 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:129
-#, markdown-text, no-wrap
+#, no-wrap
 msgid ""
 "| Armor Type | Cost (gp) | Weight | AC |\n"
 "| --- | --- | --- | --- |\n"
@@ -509,13 +461,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:130
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Bonus Spells"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:133
-#, markdown-text
 msgid ""
 "Players often ask why Magic-Users don't seem to get any benefits from their "
 "Intelligence, and Clerics from their Wisdom. Options are provided below that "
@@ -526,13 +477,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:134
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Bonus Slots"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:137
-#, markdown-text
 msgid ""
 "With this rule, spellcasters gain additional spell slots (i.e. uses per day) "
 "based on their relevant ability bonus. This allows the character to prepare "
@@ -546,7 +496,7 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:145
-#, markdown-text, no-wrap
+#, no-wrap
 msgid ""
 "| Intelligence | Bonus Spells | Bonus Cantrips |\n"
 "| --- | --- | --- |\n"
@@ -559,13 +509,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:146
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Improved Memorization"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:149
-#, markdown-text
 msgid ""
 "This option only works in combination with the Liberal Casting option. In "
 "this option, the spellcaster with a relevant ability bonus is permitted to "
@@ -580,13 +529,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:150
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Optional Spell Casting Mechanics"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:153
-#, markdown-text
 msgid ""
 "Many Game Masters wish to allow player character magic-users (and possibly "
 "clerics, as well) to cast a broader variety of spells. It is possible to "
@@ -596,13 +544,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:154
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Liberal Casting"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:157
-#, markdown-text
 msgid ""
 "In this system, spellcasters must memorize spells in order to use them. This "
 "should not be confused with preparing a spell, as found in the Core Rules; "
@@ -611,7 +558,6 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:159
-#, markdown-text
 msgid ""
 "The number of spells the caster may use per day is used in this system as "
 "both the number of spells that can be memorized, and the number that can be "
@@ -620,7 +566,6 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:161
-#, markdown-text
 msgid ""
 "An example is probably the easiest way to explain this system. Consider a "
 "second level magic-user with sleep, charm person, and shield in his or her "
@@ -631,7 +576,6 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:163
-#, markdown-text
 msgid ""
 "If this rule is used, memorized spells are retained from day to day "
 "automatically, with the power to cast them being restored at the usual time "
@@ -644,7 +588,6 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:165
-#, markdown-text
 msgid ""
 "Changing memorized spells requires the use of the Magic-User's spell book, "
 "or the Cleric's holy symbol, as appropriate to the class. The character must "
@@ -654,7 +597,6 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:167
-#, markdown-text
 msgid ""
 "This rule makes the spellcaster more powerful, but only moderately, and is "
 "particularly helpful in getting clerics to cast something other than cure "
@@ -663,13 +605,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:168
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Cast at Will"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:171
-#, markdown-text
 msgid ""
 "This system is simpler, and more powerful. Under this rule, a spellcaster "
 "may employ any spell he or she knows (i.e. has in his or her spellbook), so "
@@ -679,7 +620,6 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:173
-#, markdown-text
 msgid ""
 "This rule makes the spellcaster much more powerful than usual, and should be "
 "applied with care. It is known to be less troublesome when applied to "
@@ -688,25 +628,23 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:174
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Slot Demotion"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:177
-#, markdown-text
 msgid ""
 "This rule may be applied to either the Liberal Casting or Cast at Will rules "
 "given above as an additional enhancement. Slot demotion allows a spell "
-"caster to use a higher level available slot to cast a lower level "
-"spell. This grants no particular bonus; casting magic missile with a 3rd "
-"level slot, for instance, neither makes the spell more powerful nor gives "
-"the caster any \"change\" back."
+"caster to use a higher level available slot to cast a lower level spell. "
+"This grants no particular bonus; casting magic missile with a 3rd level "
+"slot, for instance, neither makes the spell more powerful nor gives the "
+"caster any \"change\" back."
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:179
-#, markdown-text
 msgid ""
 "However, even with this limitation, this rule makes spell casters more "
 "powerful. A fifth level magic-user casting magic missile five times is quite "
@@ -716,13 +654,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:180
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Cheap Spell Transcription"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:183
-#, markdown-text
 msgid ""
 "The GM may wish to eliminate the 500gp per spell level cost to transcribe a "
 "spell into a spellbook. In a low-treasure game, this can be a serious aid to "
@@ -732,32 +669,30 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:184
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Flavor"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:187
-#, markdown-text
 msgid ""
 "Magic should reflect the magician's personality. The player chooses visual, "
 "auditory, and / or odiferous effects for his spells, though this has no "
 "effect on the spell's actual effect in the game. So, one magician's spells "
-"might all have a purple aura while another's might all crackle when "
-"cast. This option has no effect in terms of the rules, but it's a good "
-"dramatic effect that can make playing a magician more fun. It can also be "
-"used as a form of signature."
+"might all have a purple aura while another's might all crackle when cast. "
+"This option has no effect in terms of the rules, but it's a good dramatic "
+"effect that can make playing a magician more fun. It can also be used as a "
+"form of signature."
 msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:188
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Free Cantrip Use"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:191
-#, markdown-text
 msgid ""
 "For GMs who also use the 0-Level Spells supplement, this allows magicians "
 "free, unlimited use of cantrips. These are minor spells with very little "
@@ -768,13 +703,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:192
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Detect Magic Ability"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:195
-#, markdown-text
 msgid ""
 "This ability allows a Magic-User to detect arcane magic (i.e. magic created "
 "by a Magic-User) by touch and close examination on a successful roll of 1-2 "
@@ -787,13 +721,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:196
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Inherent Detect Magic"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:199
-#, markdown-text
 msgid ""
 "Magic-User can detect magic in anything they touch. Magical items or "
 "creatures feel warm, cause a tingling sensation, or have some other unusual "
@@ -805,46 +738,42 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:200
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Inherent Read Magic"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:203
-#, markdown-text
 msgid "This simply allows Magic-Users to read magic without a spell."
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:205
-#, markdown-text
 msgid "Saving Throw Bonus"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:207
-#, markdown-text
 msgid ""
 "This option gives Magic-Users a bonus on saving throws vs. magic equal to "
 "their intelligence bonus. This represents their greater understanding of "
-"magic and ability to predict and therefore avoid spells cast at "
-"them. Because it represents the effects of a high level of training in "
-"magic, other character classes should not get this bonus, though Magic-User "
+"magic and ability to predict and therefore avoid spells cast at them. "
+"Because it represents the effects of a high level of training in magic, "
+"other character classes should not get this bonus, though Magic-User "
 "subclasses may be allowed to use it as well."
 msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:208
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Weapon Options"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:211
-#, markdown-text
 msgid ""
-"Core Rules Reminder: In addition to the walking staff and dagger, a "
-"Magic-User cano use any other weapon with a -5 penalty, as explained in the "
+"Core Rules Reminder: In addition to the walking staff and dagger, a Magic-"
+"User cano use any other weapon with a -5 penalty, as explained in the "
 "Weapons and Armor Restrictions section of the Core Rules. It wouldn't hurt "
 "for them to carry a crossbow or other, longer range missile weapon and take "
 "potshots when they can. Technically, this isn't an option, but it's a rule "
@@ -853,13 +782,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:212
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Light Weapons"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:215
-#, markdown-text
 msgid ""
 "Magic-Users may use some light weapons, including the club and sling, in "
 "addition to the usual dagger and walking staff. The GM should provide a list "
@@ -868,13 +796,12 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:216
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Simple Weapons"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:219
-#, markdown-text
 msgid ""
 "Magic-Users may use all easily-learned weapons, such as the club, "
 "quarterstaff, spear, and crossbow, in addition to the usual dagger and "
@@ -883,22 +810,20 @@ msgstr ""
 
 #. type: Title ##
 #: spellcaster/spellcaster_options.en.md:220
-#, markdown-text, no-wrap
+#, no-wrap
 msgid "Playing Without Optional Rules"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:223
-#, markdown-text
 msgid ""
-"The Magic-User can be a very challenging character to play at low "
-"levels. Use one, or at most two, of the following suggestions to improve "
-"their odds of survival without changing the rules."
+"The Magic-User can be a very challenging character to play at low levels. "
+"Use one, or at most two, of the following suggestions to improve their odds "
+"of survival without changing the rules."
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:228
-#, markdown-text
 msgid ""
 "Start magicians (and only magicians) at second level. The other classes "
 "catch up around fourth level, which balances things out nicely."
@@ -906,7 +831,6 @@ msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:228
-#, markdown-text
 msgid ""
 "Give the beginning Magic-User a weak or limited use magic item, or several "
 "magical scrolls."
@@ -914,13 +838,11 @@ msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:228
-#, markdown-text
 msgid "Give the beginning magician a +1 Ring of Protection."
 msgstr ""
 
 #. type: Bullet: '- '
 #: spellcaster/spellcaster_options.en.md:228
-#, markdown-text
 msgid ""
 "Give a starting Magic-User a guardian of some sort, such as a loyal guard "
 "dog that was raised and trained by the magician."
@@ -928,248 +850,60 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:230
-#, markdown-text
 msgid "Spell-Caster Options: A Basic Fantasy Supplement"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:232
-#, markdown-text
 msgid "Release 5"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:234
-#, markdown-text
-msgid "Copyright © 2012-2025 Tom Hoyt and Chris Gonnerman – All Rights Reserved"
+msgid ""
+"Copyright © 2012-2025 Tom Hoyt and Chris Gonnerman – All Rights Reserved"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:236
-#, markdown-text
 msgid ""
 "All textual materials in this document, as well as all maps, floorplans, "
 "diagrams, charts, and forms included herein, are distributed under the terms "
-"of the Creative Commons Attribution-ShareAlike 4.0 International "
-"License. Most other artwork presented is property of the original artist and "
-"is used with permission. Note that you may not publish or otherwise "
-"distribute this work as is without permission of the original artists; you "
-"must remove all non-licensed artwork before doing so."
+"of the Creative Commons Attribution-ShareAlike 4.0 International License. "
+"Most other artwork presented is property of the original artist and is used "
+"with permission. Note that you may not publish or otherwise distribute this "
+"work as is without permission of the original artists; you must remove all "
+"non-licensed artwork before doing so."
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:238
 #: thief-options-supplement/thief-options-supplement.en.md:105
-#, markdown-text
 msgid "The full license text can be viewed at:"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:240
 #: thief-options-supplement/thief-options-supplement.en.md:107
-#, markdown-text
 msgid "https://creativecommons.org/licenses/by-sa/4.0/"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:242
-#, markdown-text
 msgid "Contributors:R. Kevin Smoot and Luigi Castellani"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:244
-#, markdown-text
 msgid "Cover Art:"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:246
-#, markdown-text
 msgid "Artwork:"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:247
-#, markdown-text
 msgid "Proofing:"
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:15
-#, markdown-text, no-wrap
-msgid ""
-"+----------------------------------+----------------------------------+\n"
-"| **Thief Options**                | **Release **3****                |\n"
-"|                                  |                                  |\n"
-"|                                  | Copyright © 2009, 2023 Luigi     |\n"
-"|                                  | Castellani                       |\n"
-"|                                  |                                  |\n"
-"|                                  | All Rights Reserved -- CC BY-SA  |\n"
-"|                                  |                                  |\n"
-"|                                  | See last page for full license   |\n"
-"|                                  | information                      |\n"
-"+==================================+==================================+\n"
-"| **A Basic Fantasy RPG            |                                  |\n"
-"| Supplement**                     |                                  |\n"
-"+----------------------------------+----------------------------------+\n"
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:17
-#, markdown-text, no-wrap
-msgid "****www.**basicfantasy.org**\n"
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:19
-#, markdown-text
-msgid "INTRODUCTION"
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:24
-#, markdown-text
-msgid ""
-"This supplement provides additional options for Thief-class characters for "
-"use with the Basic Fantasy Role-Playing Game rules. If you do not already "
-"have a copy of the **Basic Fantasy RPG Core Rules**, please visit the "
-"website and download a copy."
-msgstr ""
-
-#. type: Fenced div block ({})
-#: thief-options-supplement/thief-options-supplement.en.md:25
-#, no-wrap
-msgid ""
-"Absolute Limit of Ability\n"
-"\n"
-"The rules which follow detail various adjustments to Thief abilities.\n"
-"However, regardless of any adjustments, no Thief ability may be higher\n"
-"than 99%.\n"
-"\n"
-"Effects of Armor\n"
-"\n"
-"This variant allows Thieves to use any kind of armor or shield, but\n"
-"applies adjustments to their Thief abilities based on what sort of armor\n"
-"is employed. Leather armor is the \"default\" type of armor, and applies\n"
-"no bonus or penalty to a Thief wearing such armor. Otherwise:\n"
-"\n"
-"- wearing no armor imparts a 10% bonus\n"
-"- wearing chain imparts a 20% penalty\n"
-"- wearing plate imparts a 40% penalty\n"
-"- wearing a shield imparts 10% penalty (cumulative with other penalties\n"
-"  above).\n"
-"\n"
-"Ability Bonus or Penalty Adjustments\n"
-"\n"
-"Each Thief ability is governed by an ability score (as given below). Add\n"
-"to each Thief ability the relevant ability score modifier times five\n"
-"(i.e. +1 gives +5%, +2 gives +10%, and so on).\n"
-"\n"
-"The dominant ability scores for Thief abilities are as follows:\n"
-"\n"
-"  ----------------------------------------- -------------------\n"
-"  **Thief Abilities**                       **Ability Score**\n"
-"  Open Locks, Pick Pockets, Move Silently   Dexterity\n"
-"  Remove Traps, Hide                        Intelligence\n"
-"  Listen                                    Wisdom\n"
-"  Climb                                     Strength\n"
-"  ----------------------------------------- -------------------\n"
-"\n"
-"Sneak Attack Adjustment\n"
-"\n"
-"To increase the effectiveness of high-level Thief characters, the GM may\n"
-"wish to grant triple Sneak Attack damage to Thieves of 9th and higher\n"
-"level.\n"
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:69
-#, markdown-text
-msgid "Racial Adjustments"
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:75
-#, markdown-text
-msgid ""
-"Characters of differing races may have differing proficiency at the various "
-"Thief abilities. To represent this, the following table may be used. Note "
-"that this table includes both **Basic Fantasy RPG Core Rules** races as well "
-"as races from the gnome and half-human Supplements."
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:77
-#, markdown-text, no-wrap
-msgid ""
-"  **Race**    **Pick Pockets**   **Open Locks**   **Remove Traps**   **Move "
-"Silently**   **Hide**   **Listen**   **Climb**\n"
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:85
-#, markdown-text, no-wrap
-msgid ""
-"  Dwarf                          +5               +5                                                "
-"+5           -10\n"
-"  Elf                            -5               -5                 +5                  "
-"+5         +5           \n"
-"  Halfling    +5                                                     +5                  "
-"+5         +5           -15\n"
-"  Gnome       +5                 +5                                                      "
-"+5         +5           -5\n"
-"  Half-Elf                                                           +5                  "
-"+5         +5           \n"
-"  Half-Orc                                        +5                                                "
-"+5           +5\n"
-"  Half-Ogre   -5                 -5               -5                 -5                  "
-"-5         +5           +15\n"
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:87
-#, markdown-text, no-wrap
-msgid "**Thief Options**\n"
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:89
-#, markdown-text, no-wrap
-msgid "**A Basic Fantasy Supplement**\n"
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:91
-#, markdown-text, no-wrap
-msgid "**Copyright © 2009, 2023 Luigi Castellani -- All Rights Reserved**\n"
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:93
-#, markdown-text, no-wrap
-msgid "**Release **3****\n"
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:103
-#, markdown-text
-msgid ""
-"![](img/thief.png){width=\"1in\" height=\"0.3535in\"}All textual materials "
-"in this document, as well as all maps, floorplans, diagrams, charts, and "
-"forms included herein, are distributed under the terms of the **Creative "
-"Commons Attribution-ShareAlike 4.0 International License**. Most other "
-"artwork presented is property of the original artist and is used with "
-"permission. Note that you may not publish or otherwise distribute this work "
-"as is without permission of the original artists; you must remove all "
-"non-licensed artwork before doing so."
-msgstr ""
-
-#. type: Plain text
-#: thief-options-supplement/thief-options-supplement.en.md:110
-#, markdown-text, no-wrap
-msgid ""
-"> Artwork: Luigi Castellani\n"
-">\n"
-"> Proofing: James Lemon\n"
 msgstr ""

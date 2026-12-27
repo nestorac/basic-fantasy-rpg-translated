@@ -1,0 +1,194 @@
+# Spanish translations for PACKAGE package
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2026-12-27 21:36+0100\n"
+"PO-Revision-Date: 2026-12-27 21:36+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:238
+#: thief-options-supplement/thief-options-supplement.en.md:105
+msgid "The full license text can be viewed at:"
+msgstr ""
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:240
+#: thief-options-supplement/thief-options-supplement.en.md:107
+msgid "https://creativecommons.org/licenses/by-sa/4.0/"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:15
+#, no-wrap
+msgid ""
+"+----------------------------------+----------------------------------+\n"
+"| **Thief Options**                | **Release **3****                |\n"
+"|                                  |                                  |\n"
+"|                                  | Copyright © 2009, 2023 Luigi     |\n"
+"|                                  | Castellani                       |\n"
+"|                                  |                                  |\n"
+"|                                  | All Rights Reserved -- CC BY-SA  |\n"
+"|                                  |                                  |\n"
+"|                                  | See last page for full license   |\n"
+"|                                  | information                      |\n"
+"+==================================+==================================+\n"
+"| **A Basic Fantasy RPG            |                                  |\n"
+"| Supplement**                     |                                  |\n"
+"+----------------------------------+----------------------------------+\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:17
+#, no-wrap
+msgid "****www.**basicfantasy.org**\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:19
+msgid "INTRODUCTION"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:24
+msgid ""
+"This supplement provides additional options for Thief-class characters for "
+"use with the Basic Fantasy Role-Playing Game rules. If you do not already "
+"have a copy of the **Basic Fantasy RPG Core Rules**, please visit the "
+"website and download a copy."
+msgstr ""
+
+#. type: Fenced div block ({})
+#: thief-options-supplement/thief-options-supplement.en.md:25
+#, no-wrap
+msgid ""
+"Absolute Limit of Ability\n"
+"\n"
+"The rules which follow detail various adjustments to Thief abilities.\n"
+"However, regardless of any adjustments, no Thief ability may be higher\n"
+"than 99%.\n"
+"\n"
+"Effects of Armor\n"
+"\n"
+"This variant allows Thieves to use any kind of armor or shield, but\n"
+"applies adjustments to their Thief abilities based on what sort of armor\n"
+"is employed. Leather armor is the \"default\" type of armor, and applies\n"
+"no bonus or penalty to a Thief wearing such armor. Otherwise:\n"
+"\n"
+"- wearing no armor imparts a 10% bonus\n"
+"- wearing chain imparts a 20% penalty\n"
+"- wearing plate imparts a 40% penalty\n"
+"- wearing a shield imparts 10% penalty (cumulative with other penalties\n"
+"  above).\n"
+"\n"
+"Ability Bonus or Penalty Adjustments\n"
+"\n"
+"Each Thief ability is governed by an ability score (as given below). Add\n"
+"to each Thief ability the relevant ability score modifier times five\n"
+"(i.e. +1 gives +5%, +2 gives +10%, and so on).\n"
+"\n"
+"The dominant ability scores for Thief abilities are as follows:\n"
+"\n"
+"  ----------------------------------------- -------------------\n"
+"  **Thief Abilities**                       **Ability Score**\n"
+"  Open Locks, Pick Pockets, Move Silently   Dexterity\n"
+"  Remove Traps, Hide                        Intelligence\n"
+"  Listen                                    Wisdom\n"
+"  Climb                                     Strength\n"
+"  ----------------------------------------- -------------------\n"
+"\n"
+"Sneak Attack Adjustment\n"
+"\n"
+"To increase the effectiveness of high-level Thief characters, the GM may\n"
+"wish to grant triple Sneak Attack damage to Thieves of 9th and higher\n"
+"level.\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:69
+msgid "Racial Adjustments"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:75
+msgid ""
+"Characters of differing races may have differing proficiency at the various "
+"Thief abilities. To represent this, the following table may be used. Note "
+"that this table includes both **Basic Fantasy RPG Core Rules** races as well "
+"as races from the gnome and half-human Supplements."
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:77
+#, no-wrap
+msgid "  **Race**    **Pick Pockets**   **Open Locks**   **Remove Traps**   **Move Silently**   **Hide**   **Listen**   **Climb**\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:85
+#, no-wrap
+msgid ""
+"  Dwarf                          +5               +5                                                +5           -10\n"
+"  Elf                            -5               -5                 +5                  +5         +5           \n"
+"  Halfling    +5                                                     +5                  +5         +5           -15\n"
+"  Gnome       +5                 +5                                                      +5         +5           -5\n"
+"  Half-Elf                                                           +5                  +5         +5           \n"
+"  Half-Orc                                        +5                                                +5           +5\n"
+"  Half-Ogre   -5                 -5               -5                 -5                  -5         +5           +15\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:87
+#, no-wrap
+msgid "**Thief Options**\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:89
+#, no-wrap
+msgid "**A Basic Fantasy Supplement**\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:91
+#, no-wrap
+msgid "**Copyright © 2009, 2023 Luigi Castellani -- All Rights Reserved**\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:93
+#, no-wrap
+msgid "**Release **3****\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:103
+msgid ""
+"![](img/thief.png){width=\"1in\" height=\"0.3535in\"}All textual materials "
+"in this document, as well as all maps, floorplans, diagrams, charts, and "
+"forms included herein, are distributed under the terms of the **Creative "
+"Commons Attribution-ShareAlike 4.0 International License**. Most other "
+"artwork presented is property of the original artist and is used with "
+"permission. Note that you may not publish or otherwise distribute this work "
+"as is without permission of the original artists; you must remove all non-"
+"licensed artwork before doing so."
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:110
+#, no-wrap
+msgid ""
+"> Artwork: Luigi Castellani\n"
+">\n"
+"> Proofing: James Lemon\n"
+msgstr ""
