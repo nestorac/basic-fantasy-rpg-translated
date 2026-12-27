@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2026-12-27 21:36+0100\n"
-"PO-Revision-Date: 2026-12-27 21:57+0100\n"
+"PO-Revision-Date: 2026-12-27 21:59+0100\n"
 "Last-Translator: Grok\n"
 "Language-Team: none\n"
 "Language: es\n"
@@ -321,3 +321,157 @@ msgstr ""
 "el DJ puede querer hacer una selección distinta para cada una. En general, cualquiera de estos ataques opcionales "
 "se realiza apuntando el Usuario de Magia al objetivo deseado y "
 "posiblemente pronunciando una palabra o frase mágica."
+
+#. type: Title ###
+#: spellcaster/spellcaster_options.en.md:74
+#, no-wrap
+msgid "Arcane Dagger"
+msgstr "Daga arcana"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:77
+msgid ""
+"An arcane dagger is a glowing, blade-like shard of magical energy. It is "
+"treated as a normal missile weapon, with an attack roll against the target's "
+"normal AC. The Magic-User adds their normal Attack Bonus (AB) as well as any "
+"Intelligence bonus and applies normal adjustments for range (short 10', "
+"medium 20', long 30'). On a successful hit the arcane dagger inflicts 1d4 "
+"points of damage. At first level the arcane dagger is treated as being "
+"equivalent to an ordinary weapon, and is thus unable to hit creatures that "
+"are only hit by silver or magical weapons. At 4th level the Magic-User "
+"becomes able to harm creatures normally hit only by silver weapons, and at "
+"8th level the Magic-User can also hit creatures normally affected only by "
+"magical weapons. At 12th level all ranges are doubled. This attack can "
+"affect inanimate objects. An arcane dagger disappears after being used; no "
+"debris is left behind."
+msgstr ""
+"Una daga arcana es un fragmento brillante con forma de hoja de energía mágica. Se trata "
+"como un arma arrojadiza normal, con una tirada de ataque contra la CA normal del objetivo. "
+"El Usuario de Magia suma su Bonificador de Ataque (BA) normal así como cualquier "
+"bonificador de Inteligencia y aplica los ajustes normales por alcance (corto 10', "
+"medio 20', largo 30'). Con un impacto exitoso la daga arcana inflige 1d4 "
+"puntos de daño. En el primer nivel la daga arcana se trata como equivalente a un arma ordinaria, "
+"y por tanto no puede dañar criaturas que solo sean afectadas por armas de plata o mágicas. En el nivel 4 el Usuario de Magia "
+"puede dañar criaturas que normalmente solo son afectadas por armas de plata, y en el nivel 8 "
+"también puede dañar criaturas que normalmente solo son afectadas por armas mágicas. En el nivel 12 todos los alcances se duplican. Este ataque puede "
+"afectar objetos inanimados. Una daga arcana desaparece después de usarse; no queda ningún resto."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:78
+#, no-wrap
+msgid "Arcane Blast"
+msgstr "Explosión arcana"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:81
+msgid ""
+"This is a bolt of raw magic with a range of 30 feet which inflicts 1d4 "
+"points of damage. No roll is required to launch an arcane blast, but the "
+"target may save vs. Death Ray to avoid all damage. Since it is pure magic, "
+"it will affect creatures which are only affected by magical weapons, but "
+"like a magic missile it does not affect inanimate objects. At 6th level the "
+"damage is increased to 2d4, and at 12th level the range increases to 60 feet."
+msgstr ""
+"Es un rayo de magia pura con un alcance de 30 pies que inflige 1d4 "
+"puntos de daño. No se requiere ninguna tirada para lanzar una explosión arcana, pero el "
+"objetivo puede salvarse contra Rayo de Muerte para evitar todo el daño. Como es magia pura, "
+"afecta a criaturas que solo son afectadas por armas mágicas, pero "
+"al igual que un misil mágico no afecta objetos inanimados. En el nivel 6 el "
+"daño aumenta a 2d4, y en el nivel 12 el alcance aumenta a 60 pies."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:82
+#, no-wrap
+msgid "Arcane Dart"
+msgstr "Dardo arcano"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:85
+msgid ""
+"An arcane dart is launched by a Magic-User using an ability roll, as "
+"explained in the Ability Rolls section of the Basic Fantasy RPG Core Rules. "
+"For convenience the relevant table is given below. If the GM does not use "
+"the Ability Roll mechanic for other purposes, it may not be appropriate to "
+"use this version in the campaign."
+msgstr ""
+"Un dardo arcano se lanza por un Usuario de Magia usando una tirada de característica, como "
+"se explica en la sección de Tiradas de Característica de las Reglas Básicas de Basic Fantasy RPG. "
+"Por conveniencia se da la tabla relevante a continuación. Si el DJ no usa "
+"la mecánica de Tirada de Característica para otros propósitos, puede que no sea apropiado "
+"usar esta versión en la campaña."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:87
+msgid ""
+"To launch an arcane dart the Magic-User must make an ability roll using "
+"Intelligence on the table below; the player (or GM) rolls 1d20 and adds the "
+"ability bonus for Intelligence. If the result is equal to or greater than "
+"the number given on the table, the attack is successful and the bolt hits. "
+"This attack has a range of 30 feet and inflicts 1d4 points of damage; it "
+"affects creatures only affected by magical weapons, but not inanimate "
+"objects, much like the spell magic missile. At 9th level the range increases "
+"to 60 feet."
+msgstr ""
+"Para lanzar un dardo arcano el Usuario de Magia debe hacer una tirada de característica usando "
+"Inteligencia en la tabla de abajo; el jugador (o el DJ) tira 1d20 y suma el "
+"bonificador de Inteligencia. Si el resultado es igual o mayor que "
+"el número de la tabla, el ataque tiene éxito y el proyectil impacta. "
+"Este ataque tiene un alcance de 30 pies e inflige 1d4 puntos de daño; afecta "
+"a criaturas que solo son afectadas por armas mágicas, pero no a objetos inanimados, "
+"de forma similar al conjuro misil mágico. En el nivel 9 el alcance aumenta a 60 pies."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:101
+#, no-wrap
+msgid ""
+"| Level | Target |\n"
+"| --- | --- |\n"
+"| 1 | 17 |\n"
+"| 2-3 | 16 |\n"
+"| 4-5 | 15 |\n"
+"| 6-7 | 14 |\n"
+"| 8-9 | 13 |\n"
+"| 10-11 | 12 |\n"
+"| 12-13 | 11 |\n"
+"| 14-15 | 10 |\n"
+"| 16-17 | 9 |\n"
+"| 18-19 | 8 |\n"
+"| 20 | 7 |\n"
+msgstr ""
+"| Nivel | Objetivo |\n"
+"| --- | --- |\n"
+"| 1 | 17 |\n"
+"| 2-3 | 16 |\n"
+"| 4-5 | 15 |\n"
+"| 6-7 | 14 |\n"
+"| 8-9 | 13 |\n"
+"| 10-11 | 12 |\n"
+"| 12-13 | 11 |\n"
+"| 14-15 | 10 |\n"
+"| 16-17 | 9 |\n"
+"| 18-19 | 8 |\n"
+"| 20 | 7 |\n"
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:102
+#, no-wrap
+msgid "Armor Options"
+msgstr "Opciones de armadura"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:105
+msgid ""
+"Core Rules Reminder: Magic-Users are already able to wear armor, but cannot "
+"cast spells while doing so, as explained in the Weapons and Armor "
+"Restrictions section of the Core Rules. It might be a good idea for a "
+"magician to carry a suit of armor in some way and put it on after the day's "
+"spells are exhausted. This isn't technically a rules option, of course, but "
+"it is an option. The GM may choose to apply one or more of the following "
+"additional options if desired."
+msgstr ""
+"Recordatorio de las Reglas Básicas: Los Usuarios de Magia ya pueden llevar armadura, pero no pueden "
+"conjurar mientras la llevan, como se explica en la sección de Restricciones de Armas y Armadura "
+"de las Reglas Básicas. Puede ser una buena idea que un mago lleve un traje de armadura de alguna forma y se lo ponga después de agotar "
+"los conjuros del día. Esto no es técnicamente una opción de reglas, por supuesto, pero "
+"es una opción. El DJ puede elegir aplicar una o más de las siguientes "
+"opciones adicionales si lo desea."
