@@ -1,6 +1,6 @@
 # Makefile for generating PDF and web versions from Markdown sources
 # For each manual listed in manuals.txt, for each language MD (*.xx.md):
-#   - PDF is generated directly with pandoc + xelatex
+#   - PDF is generated directly with pandoc + xelatex (A4, 1cm margins, two columns)
 #   - HTML is generated with pandoc
 # Requires: pandoc and a LaTeX engine (xelatex recommended)
 
@@ -43,7 +43,11 @@ $(WEB_DIR)/style.css:
 RESOURCE_PATH := $(shell echo ". $(MANUALS)" | tr ' ' ':')
 
 PANDOC_WEB_OPTS := --standalone --toc --toc-depth=2 --css=style.css --resource-path=$(RESOURCE_PATH)
-PANDOC_PDF_OPTS := --toc --toc-depth=2 --pdf-engine=xelatex --resource-path=$(RESOURCE_PATH)
+PANDOC_PDF_OPTS := --toc --toc-depth=2 --pdf-engine=xelatex \
+	-V papersize=a4 \
+	-V geometry:margin=1cm \
+	-V classoption=twocolumn \
+	--resource-path=$(RESOURCE_PATH)
 
 # Generate everything: for each manual, for each language MD
 pdf web: dirs resources css
@@ -94,4 +98,4 @@ clean:
 help:
 	@echo "Targets: all, pdf, web, clean, help"
 	@echo "For each manual in manuals.txt, for each language MD (*.xx.md):"
-	@echo "  generates PDF (pandoc + xelatex) and HTML (pandoc) directly from that MD."
+	@echo "  generates PDF (A4, 1cm margins, two columns) and HTML directly from that MD."
