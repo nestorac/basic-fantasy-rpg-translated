@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2026-12-27 21:36+0100\n"
-"PO-Revision-Date: 2026-12-27 21:59+0100\n"
+"PO-Revision-Date: 2026-12-27 22:00+0100\n"
 "Last-Translator: Grok\n"
 "Language-Team: none\n"
 "Language: es\n"
@@ -475,3 +475,442 @@ msgstr ""
 "los conjuros del día. Esto no es técnicamente una opción de reglas, por supuesto, pero "
 "es una opción. El DJ puede elegir aplicar una o más de las siguientes "
 "opciones adicionales si lo desea."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:106
+#, no-wrap
+msgid "Spell Failure"
+msgstr "Fallo de conjuro"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:109
+msgid ""
+"Magic-users can cast magic spells while wearing armor, however spell-casting "
+"in armor may cause the spell to fizzle. Whenever a Magic-User casts a spell "
+"in armor, roll 1d20. If the roll is equal to or higher than the armor's base "
+"AC, the spell is successful. Otherwise, the spell fails and the spell slot "
+"is expended."
+msgstr ""
+"Los Usuarios de Magia pueden conjurar hechizos mientras llevan armadura, sin embargo conjurar "
+"con armadura puede hacer que el conjuro falle. Cuando un Usuario de Magia conjura un hechizo "
+"con armadura, tira 1d20. Si la tirada es igual o superior a la CA base de la armadura, "
+"el conjuro tiene éxito. En caso contrario, el conjuro falla y se gasta el espacio de conjuro."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:110
+#, no-wrap
+msgid "Light Armor"
+msgstr "Armadura ligera"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:113
+msgid ""
+"Simply put, Magic-Users can cast spells normally while wearing leather or "
+"any lighter armor."
+msgstr ""
+"En resumen, los Usuarios de Magia pueden conjurar hechizos normalmente mientras llevan armadura de cuero o "
+"cualquier armadura más ligera."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:114
+#, no-wrap
+msgid "Special Armor"
+msgstr "Armadura especial"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:117
+msgid ""
+"Magic-Users can cast spells normally while wearing any light or medium "
+"armor, up to and including chainmail, provided that the armor must be custom "
+"made to allow them a full range of motion or otherwise support spell casting."
+msgstr ""
+"Los Usuarios de Magia pueden conjurar hechizos normalmente mientras llevan cualquier armadura ligera o media, "
+"hasta e incluyendo la cota de malla, siempre que la armadura esté hecha a medida "
+"para permitirles un rango completo de movimiento o apoyar de otro modo la conjuración."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:119
+msgid ""
+"The following table is for use with this option. Additional armor types from "
+"the Equipment Emporium have been included in case the GM is using that "
+"supplement as well."
+msgstr ""
+"La siguiente tabla es para usar con esta opción. Se han incluido tipos de armadura adicionales del "
+"Emporio de Equipamiento en caso de que el DJ esté usando ese "
+"suplemento también."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:129
+#, no-wrap
+msgid ""
+"| Armor Type | Cost (gp) | Weight | AC |\n"
+"| --- | --- | --- | --- |\n"
+"| Magician's padded or quilted | 30 | 10 | 12 |\n"
+"| Magician's hide | 20 | 30 | 13 |\n"
+"| Magician's leather | 40 | 15 | 13 |\n"
+"| Magician's studded leather | 60 | 25 | 14 |\n"
+"| Magician's ring mail | 50 | 30 | 14 |\n"
+"| Magician's brigandine | 160 | 30 | 15 |\n"
+"| Magician's chain mail | 120 | 40 | 15 |\n"
+msgstr ""
+"| Tipo de Armadura | Coste (mo) | Peso | CA |\n"
+"| --- | --- | --- | --- |\n"
+"| Acolchada o acolchada de mago | 30 | 10 | 12 |\n"
+"| Piel de mago | 20 | 30 | 13 |\n"
+"| Cuero de mago | 40 | 15 | 13 |\n"
+"| Cuero tachonado de mago | 60 | 25 | 14 |\n"
+"| Cota de anillos de mago | 50 | 30 | 14 |\n"
+"| Brigantina de mago | 160 | 30 | 15 |\n"
+"| Cota de malla de mago | 120 | 40 | 15 |\n"
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:130
+#, no-wrap
+msgid "Bonus Spells"
+msgstr "Conjuros adicionales"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:133
+msgid ""
+"Players often ask why Magic-Users don't seem to get any benefits from their "
+"Intelligence, and Clerics from their Wisdom. Options are provided below that "
+"will increase the power or flexibility of spellcasters based on these "
+"bonuses. Most of these rules can be applied equally well to either class (or "
+"to subclasses, if such are used in your game)."
+msgstr ""
+"Los jugadores a menudo preguntan por qué los Usuarios de Magia no parecen obtener ningún beneficio de su "
+"Inteligencia, y los Clérigos de su Sabiduría. A continuación se proporcionan opciones que "
+"aumentarán el poder o la flexibilidad de los conjuradores basados en estos "
+"bonificadores. La mayoría de estas reglas se pueden aplicar igualmente bien a cualquiera de las dos clases (o "
+"a subclases, si se usan en tu juego)."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:134
+#, no-wrap
+msgid "Bonus Slots"
+msgstr "Espacios adicionales"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:137
+msgid ""
+"With this rule, spellcasters gain additional spell slots (i.e. uses per day) "
+"based on their relevant ability bonus. This allows the character to prepare "
+"more spells of certain levels than usual. Characters may not prepare spells "
+"above the level they can cast, so even though a character with an 18 "
+"intelligence gets a second level spell as a bonus spell, he or she can't "
+"prepare second level spells until reaching third level. If the GM uses the "
+"optional 0-Level Spells supplement, then the cantrip column can also be "
+"used. Use the following table."
+msgstr ""
+"Con esta regla, los conjuradores obtienen espacios de conjuro adicionales (es decir, usos por día) "
+"basados en su bonificador de característica relevante. Esto permite al personaje preparar "
+"más conjuros de ciertos niveles de lo habitual. Los personajes no pueden preparar conjuros "
+"por encima del nivel que pueden conjurar, así que aunque un personaje con 18 de "
+"inteligencia obtiene un conjuro de segundo nivel como conjuro adicional, no puede "
+"preparar conjuros de segundo nivel hasta alcanzar el tercer nivel. Si el DJ usa el "
+"suplemento opcional de Conjuros de Nivel 0, entonces también se puede usar la columna de cantrips. "
+"Usa la siguiente tabla."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:145
+#, no-wrap
+msgid ""
+"| Intelligence | Bonus Spells | Bonus Cantrips |\n"
+"| --- | --- | --- |\n"
+"| 9-11 | No bonus spells | 0 |\n"
+"| 12 | No bonus spells | +1 |\n"
+"| 13-15 | 1 x 1st level spell | +1 |\n"
+"| 16-17 | 2 x 1st level spells | +2 |\n"
+"| 18 | 2 x 1st, 1 x 2nd level spells | +3 |\n"
+msgstr ""
+"| Inteligencia | Conjuros adicionales | Cantrips adicionales |\n"
+"| --- | --- | --- |\n"
+"| 9-11 | Sin conjuros adicionales | 0 |\n"
+"| 12 | Sin conjuros adicionales | +1 |\n"
+"| 13-15 | 1 x conjuro de 1er nivel | +1 |\n"
+"| 16-17 | 2 x conjuros de 1er nivel | +2 |\n"
+"| 18 | 2 x 1er, 1 x conjuro de 2º nivel | +3 |\n"
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:146
+#, no-wrap
+msgid "Improved Memorization"
+msgstr "Memorización mejorada"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:149
+msgid ""
+"This option only works in combination with the Liberal Casting option. In "
+"this option, the spellcaster with a relevant ability bonus is permitted to "
+"memorize more spells than the number given for their class and level. The "
+"spellcaster can memorize one additional spell of each level he or she can "
+"cast for each point of ability bonus. Thus, a fifth level Magic-User with an "
+"Intelligence of 16 (+2) can memorize 4 first level, 4 second level, and 3 "
+"third level spells. Of course, a Magic-User must first learn these "
+"additional spells and add them to his or her spellbook, and just as "
+"obviously, Clerics using this rule have no such restriction."
+msgstr ""
+"Esta opción solo funciona en combinación con la opción de Conjuración liberal. En "
+"esta opción, el conjurador con un bonificador de característica relevante puede "
+"memorizar más conjuros que el número dado para su clase y nivel. El "
+"conjurador puede memorizar un conjuro adicional de cada nivel que puede "
+"conjurar por cada punto de bonificador de característica. Así, un Usuario de Magia de quinto nivel con una "
+"Inteligencia de 16 (+2) puede memorizar 4 conjuros de primer nivel, 4 de segundo nivel y 3 "
+"de tercer nivel. Por supuesto, un Usuario de Magia debe primero aprender estos "
+"conjuros adicionales y añadirlos a su libro de conjuros, y obviamente, los Clérigos que usen esta regla no tienen tal restricción."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:150
+#, no-wrap
+msgid "Optional Spell Casting Mechanics"
+msgstr "Mecánicas opcionales de conjuración"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:153
+msgid ""
+"Many Game Masters wish to allow player character magic-users (and possibly "
+"clerics, as well) to cast a broader variety of spells. It is possible to "
+"increase the variety of spells a spellcaster can use per day in a variety of "
+"ways, as follows:"
+msgstr ""
+"Muchos Directores de Juego desean permitir a los usuarios de magia de los jugadores (y posiblemente "
+"a los clérigos también) conjurar una variedad más amplia de hechizos. Es posible "
+"aumentar la variedad de hechizos que un conjurador puede usar por día de varias "
+"formas, como sigue:"
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:154
+#, no-wrap
+msgid "Liberal Casting"
+msgstr "Conjuración liberal"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:157
+msgid ""
+"In this system, spellcasters must memorize spells in order to use them. This "
+"should not be confused with preparing a spell, as found in the Core Rules; "
+"in this system, a memorized spell is not lost when it is cast."
+msgstr ""
+"En este sistema, los conjuradores deben memorizar hechizos para poder usarlos. Esto "
+"no debe confundirse con preparar un hechizo, como se encuentra en las Reglas Básicas; "
+"en este sistema, un hechizo memorizado no se pierde cuando se conjura."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:159
+msgid ""
+"The number of spells the caster may use per day is used in this system as "
+"both the number of spells that can be memorized, and the number that can be "
+"cast. However, the two functions are separated."
+msgstr ""
+"El número de hechizos que el conjurador puede usar por día se usa en este sistema como "
+"tanto el número de hechizos que se pueden memorizar, como el número que se pueden "
+"conjurar. Sin embargo, las dos funciones están separadas."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:161
+msgid ""
+"An example is probably the easiest way to explain this system. Consider a "
+"second level magic-user with sleep, charm person, and shield in his or her "
+"spellbook. A second level magic-user can memorize two spells per day; let's "
+"say he or she chooses to memorize sleep and shield. The magic-user may then "
+"cast either sleep or shield any number of times that day, up to the two "
+"spells per day limit. The magic-user could not cast charm person that day, "
+"as it was not memorized."
+msgstr ""
+"Un ejemplo es probablemente la forma más fácil de explicar este sistema. Considera un "
+"usuario de magia de segundo nivel con dormir, encantar persona y escudo en su "
+"libro de conjuros. Un usuario de magia de segundo nivel puede memorizar dos hechizos por día; digamos "
+"que elige memorizar dormir y escudo. El usuario de magia puede entonces "
+"conjurar dormir o escudo cualquier número de veces ese día, hasta el límite de dos "
+"hechizos por día. El usuario de magia no podría conjurar encantar persona ese día, "
+"ya que no estaba memorizado."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:162
+#, no-wrap
+msgid "Cast at Will"
+msgstr "Conjurar a voluntad"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:165
+msgid ""
+"With this option, Magic-Users may cast any spell in their spellbook any "
+"number of times per day, limited only by the number of spell slots of the "
+"appropriate level they have. This is similar to the way Clerics cast spells "
+"in the Core Rules."
+msgstr ""
+"Con esta opción, los Usuarios de Magia pueden conjurar cualquier hechizo de su libro de conjuros cualquier "
+"número de veces por día, limitado solo por el número de espacios de conjuro del "
+"nivel apropiado que tengan. Esto es similar a la forma en que los Clérigos conjuran hechizos "
+"en las Reglas Básicas."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:166
+#, no-wrap
+msgid "Slot Demotion"
+msgstr "Degradación de espacios"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:169
+msgid ""
+"This option allows a spellcaster to use a higher level spell slot to cast a "
+"lower level spell. For example, a third level Magic-User could use one of "
+"his or her second level spell slots to cast a first level spell."
+msgstr ""
+"Esta opción permite a un conjurador usar un espacio de conjuro de nivel superior para conjurar un "
+"hechizo de nivel inferior. Por ejemplo, un Usuario de Magia de tercer nivel podría usar uno de "
+"sus espacios de conjuro de segundo nivel para conjurar un hechizo de primer nivel."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:170
+#, no-wrap
+msgid "Cheap Spell Transcription"
+msgstr "Transcripción barata de conjuros"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:173
+msgid ""
+"Normally, transcribing a spell into a spellbook costs 100 gp per spell level "
+"and takes one day per spell level. With this option, the cost is reduced to "
+"10 gp per spell level, and the time is reduced to one hour per spell level."
+msgstr ""
+"Normalmente, transcribir un hechizo en un libro de conjuros cuesta 100 mo por nivel de hechizo "
+"y lleva un día por nivel de hechizo. Con esta opción, el coste se reduce a "
+"10 mo por nivel de hechizo, y el tiempo se reduce a una hora por nivel de hechizo."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:174
+#, no-wrap
+msgid "Flavor"
+msgstr "Sabor"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:177
+msgid ""
+"These options are primarily for flavor, and have little or no mechanical "
+"effect on the game."
+msgstr ""
+"Estas opciones son principalmente para dar sabor, y tienen poco o ningún efecto mecánico "
+"en el juego."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:178
+#, no-wrap
+msgid "Free Cantrip Use"
+msgstr "Uso gratuito de cantrips"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:181
+msgid ""
+"If the GM is using the 0-Level Spells supplement, Magic-Users may cast "
+"cantrips freely, without using a spell slot."
+msgstr ""
+"Si el DJ está usando el suplemento de Conjuros de Nivel 0, los Usuarios de Magia pueden conjurar "
+"cantrips libremente, sin usar un espacio de conjuro."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:182
+#, no-wrap
+msgid "Detect Magic Ability"
+msgstr "Habilidad de Detectar Magia"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:185
+msgid ""
+"Magic-Users have a natural ability to detect magic, as per the spell, but "
+"only once per day."
+msgstr ""
+"Los Usuarios de Magia tienen una habilidad natural para detectar magia, como el hechizo, pero "
+"solo una vez al día."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:186
+#, no-wrap
+msgid "Inherent Detect Magic"
+msgstr "Detectar Magia inherente"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:189
+msgid ""
+"Magic-Users can use Detect Magic at will, as a natural ability."
+msgstr ""
+"Los Usuarios de Magia pueden usar Detectar Magia a voluntad, como una habilidad natural."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:190
+#, no-wrap
+msgid "Inherent Read Magic"
+msgstr "Leer Magia inherente"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:193
+msgid ""
+"Magic-Users can use Read Magic at will, as a natural ability."
+msgstr ""
+"Los Usuarios de Magia pueden usar Leer Magia a voluntad, como una habilidad natural."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:194
+#, no-wrap
+msgid "Weapon Options"
+msgstr "Opciones de armas"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:197
+msgid ""
+"These options expand the weapon choices available to Magic-Users."
+msgstr ""
+"Estas opciones amplían las opciones de armas disponibles para los Usuarios de Magia."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:198
+#, no-wrap
+msgid "Light Weapons"
+msgstr "Armas ligeras"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:201
+msgid ""
+"Magic-Users may use any light weapon, in addition to the dagger and staff "
+"allowed by the Core Rules."
+msgstr ""
+"Los Usuarios de Magia pueden usar cualquier arma ligera, además de la daga y el bastón "
+"permitidos por las Reglas Básicas."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:202
+#, no-wrap
+msgid "Simple Weapons"
+msgstr "Armas sencillas"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:205
+msgid ""
+"Magic-Users may use any simple weapon."
+msgstr ""
+"Los Usuarios de Magia pueden usar cualquier arma sencilla."
+
+#. type: Title ##
+#: spellcaster/spellcaster_options.en.md:206
+#, no-wrap
+msgid "Playing Without Optional Rules"
+msgstr "Jugar sin reglas opcionales"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:209
+msgid ""
+"Of course, it is always an option to simply play with the Core Rules as "
+"written, without any of the optional rules from this supplement."
+msgstr ""
+"Por supuesto, siempre es una opción simplemente jugar con las Reglas Básicas tal como "
+"están escritas, sin ninguna de las reglas opcionales de este suplemento."
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:238
+msgid "The full license text can be viewed at:"
+msgstr "El texto completo de la licencia se puede consultar en:"
+
+#. type: Plain text
+#: spellcaster/spellcaster_options.en.md:240
+msgid "https://creativecommons.org/licenses/by-sa/4.0/"
+msgstr "https://creativecommons.org/licenses/by-sa/4.0/"
