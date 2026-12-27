@@ -1,16 +1,15 @@
-# Makefile for generating PDF and web versions of the translated supplements
+# Makefile for generating PDF and web versions from Markdown sources
+# Discovers all */*.xx.md files (any language code) and builds HTML + PDF for each.
 # Requires: pandoc and weasyprint
 
 BUILD_DIR := build
 WEB_DIR := $(BUILD_DIR)/web
 PDF_DIR := $(BUILD_DIR)/pdf
 
-# Find existing markdown sources (flat list)
-EN_MDS := $(wildcard */*.en.md)
-ES_MDS := $(wildcard */*.es.md)
-ALL_MDS := $(EN_MDS) $(ES_MDS)
+# All language-coded markdown files (e.g. spellcaster/spellcaster_options.en.md)
+MDS := $(wildcard */*.*.md)
 
-.PHONY: all pdf web clean dirs help index css resources
+.PHONY: all pdf web clean dirs help index css resources web-htmls pdf-htmls pdfs
 
 all: pdf web
 
@@ -19,13 +18,15 @@ dirs:
 
 css: $(WEB_DIR)/style.css $(PDF_DIR)/print.css
 
-# Copy images and other resources so relative paths work in HTML/PDF
+# Generic resource copy: any img/ directories under source folders
 resources: dirs
-	@if [ -d thief-options-supplement/img ]; then \
-		mkdir -p $(PDF_DIR)/img $(WEB_DIR)/img; \
-		cp -a thief-options-supplement/img/. $(PDF_DIR)/img/; \
-		cp -a thief-options-supplement/img/. $(WEB_DIR)/img/; \
-	fi
+	@for d in */img; do \
+		if [ -d "$$d" ]; then \
+			mkdir -p $(PDF_DIR)/img $(WEB_DIR)/img; \
+			cp -a "$$d/." $(PDF_DIR)/img/; \
+			cp -a "$$d/." $(WEB_DIR)/img/; \
+		fi; \
+	done
 
 $(WEB_DIR)/style.css:
 	@echo 'body { font-family: system-ui, -apple-system, sans-serif; max-width: 800px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #333; }' > $@
@@ -50,70 +51,60 @@ $(PDF_DIR)/print.css:
 	@echo 'p { margin: 0.4em 0; }' >> $@
 	@echo 'nav, .toc { column-span: all; margin-bottom: 1em; }' >> $@
 
+# Dynamic index page listing all generated manuals and languages
 index: $(WEB_DIR)/index.html
 
 $(WEB_DIR)/index.html: dirs css
 	@echo '<!DOCTYPE html>' > $@
 	@echo '<html lang="en"><head><meta charset="utf-8"><title>Basic Fantasy RPG Translated</title><link rel="stylesheet" href="style.css"></head><body>' >> $@
 	@echo '<h1>Basic Fantasy RPG — Translated Supplements</h1>' >> $@
-	@echo '<h2>Spellcaster Options / Opciones de Conjuradores</h2><ul>' >> $@
-	@echo '<li><a href="spellcaster_options.en.html">English</a></li>' >> $@
-	@echo '<li><a href="spellcaster_options.es.html">Castellano</a></li></ul>' >> $@
-	@echo '<h2>Thief Options Supplement / Suplemento de Opciones del Ladrón</h2><ul>' >> $@
-	@echo '<li><a href="thief-options-supplement.en.html">English</a></li>' >> $@
-	@echo '<li>Castellano (pending translation)</li></ul>' >> $@
+	@echo '<ul>' >> $@
+	@for md in $(MDS); do \
+		base=$$(basename "$$md" .md); \
+		lang=$${base##*.}; \
+		name=$${base%.*}; \
+		echo "<li><a href=\"$$base.html\">$$name ($$lang)</a></li>" >> $@; \
+	done
+	@echo '</ul>' >> $@
 	@echo '<p><small>Generated from Markdown sources. License: CC BY-SA.</small></p></body></html>' >> $@
 
 PANDOC_WEB_OPTS := --standalone --toc --toc-depth=2 --css=style.css --resource-path=.:thief-options-supplement:spellcaster
 PANDOC_PDF_HTML_OPTS := --standalone --toc --toc-depth=2 --css=print.css --resource-path=.:thief-options-supplement:spellcaster
 
-# Explicit rules for known files (more reliable)
-$(WEB_DIR)/spellcaster_options.en.html: spellcaster/spellcaster_options.en.md $(WEB_DIR)/style.css | dirs resources
-	pandoc $< -o $@ $(PANDOC_WEB_OPTS) --metadata title="Spellcaster Options" --metadata lang=en
+web-htmls: dirs resources css
+	@for md in $(MDS); do \
+		base=$$(basename "$$md" .md); \
+		lang=$${base##*.}; \
+		title=$$(head -n 30 "$$md" | grep -m1 '^# ' | sed 's/^# //' || echo "$$base"); \
+		echo "Generating web $$base.html"; \
+		pandoc "$$md" -o $(WEB_DIR)/$$base.html $(PANDOC_WEB_OPTS) --metadata title="$$title" --metadata lang=$$lang; \
+	done
 
-$(WEB_DIR)/spellcaster_options.es.html: spellcaster/spellcaster_options.es.md $(WEB_DIR)/style.css | dirs resources
-	pandoc $< -o $@ $(PANDOC_WEB_OPTS) --metadata title="Opciones de Conjuradores" --metadata lang=es
+pdf-htmls: dirs resources css
+	@for md in $(MDS); do \
+		base=$$(basename "$$md" .md); \
+		lang=$${base##*.}; \
+		title=$$(head -n 30 "$$md" | grep -m1 '^# ' | sed 's/^# //' || echo "$$base"); \
+		echo "Generating PDF intermediate $$base.html"; \
+		pandoc "$$md" -o $(PDF_DIR)/$$base.html $(PANDOC_PDF_HTML_OPTS) --metadata title="$$title" --metadata lang=$$lang; \
+	done
 
-$(WEB_DIR)/thief-options-supplement.en.html: thief-options-supplement/thief-options-supplement.en.md $(WEB_DIR)/style.css | dirs resources
-	pandoc $< -o $@ $(PANDOC_WEB_OPTS) --metadata title="Thief Options" --metadata lang=en
+pdfs: pdf-htmls
+	@for html in $(PDF_DIR)/*.html; do \
+		[ -f "$$html" ] || continue; \
+		pdf=$${html%.html}.pdf; \
+		echo "Generating $$pdf"; \
+		weasyprint "$$html" "$$pdf"; \
+	done
 
-# Spanish thief when it exists
-ifneq ($(wildcard thief-options-supplement/thief-options-supplement.es.md),)
-$(WEB_DIR)/thief-options-supplement.es.html: thief-options-supplement/thief-options-supplement.es.md $(WEB_DIR)/style.css | dirs resources
-	pandoc $< -o $@ $(PANDOC_WEB_OPTS) --metadata title="Opciones del Ladrón" --metadata lang=es
-WEB_THIEF_ES := $(WEB_DIR)/thief-options-supplement.es.html
-else
-WEB_THIEF_ES :=
-endif
+web: dirs css index resources web-htmls
 
-$(PDF_DIR)/spellcaster_options.en.html: spellcaster/spellcaster_options.en.md $(PDF_DIR)/print.css | dirs resources
-	pandoc $< -o $@ $(PANDOC_PDF_HTML_OPTS) --metadata title="Spellcaster Options" --metadata lang=en
-
-$(PDF_DIR)/spellcaster_options.es.html: spellcaster/spellcaster_options.es.md $(PDF_DIR)/print.css | dirs resources
-	pandoc $< -o $@ $(PANDOC_PDF_HTML_OPTS) --metadata title="Opciones de Conjuradores" --metadata lang=es
-
-$(PDF_DIR)/thief-options-supplement.en.html: thief-options-supplement/thief-options-supplement.en.md $(PDF_DIR)/print.css | dirs resources
-	pandoc $< -o $@ $(PANDOC_PDF_HTML_OPTS) --metadata title="Thief Options" --metadata lang=en
-
-ifneq ($(wildcard thief-options-supplement/thief-options-supplement.es.md),)
-$(PDF_DIR)/thief-options-supplement.es.html: thief-options-supplement/thief-options-supplement.es.md $(PDF_DIR)/print.css | dirs resources
-	pandoc $< -o $@ $(PANDOC_PDF_HTML_OPTS) --metadata title="Opciones del Ladrón" --metadata lang=es
-PDF_THIEF_ES_HTML := $(PDF_DIR)/thief-options-supplement.es.html
-else
-PDF_THIEF_ES_HTML :=
-endif
-
-$(PDF_DIR)/%.pdf: $(PDF_DIR)/%.html
-	weasyprint $< $@
-
-web: dirs css index resources $(WEB_DIR)/spellcaster_options.en.html $(WEB_DIR)/spellcaster_options.es.html $(WEB_DIR)/thief-options-supplement.en.html $(WEB_THIEF_ES)
-
-pdf: dirs resources $(PDF_DIR)/spellcaster_options.en.pdf $(PDF_DIR)/spellcaster_options.es.pdf $(PDF_DIR)/thief-options-supplement.en.pdf $(patsubst %.html,%.pdf,$(PDF_THIEF_ES_HTML))
+pdf: dirs resources pdfs
 
 clean:
 	rm -rf $(BUILD_DIR)
 
 help:
 	@echo "Targets: all, pdf, web, clean, help"
-	@echo "Builds available English and Spanish versions."
-	@echo "Copies image resources so relative paths work in PDF and web."
+	@echo "Automatically builds HTML (web) and PDF for every */*.xx.md found."
+	@echo "Copies image resources so relative paths work."
