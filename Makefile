@@ -42,7 +42,7 @@ $(WEB_DIR)/style.css:
 
 $(PDF_DIR)/print.css:
 	@echo '@page { size: A4; margin: 1cm; }' > $@
-	@echo 'body { font-family: "Liberation Serif", "DejaVu Serif", serif; font-size: 10pt; line-height: 1.35; color: #000; column-count: 2; column-gap: 0.8cm; text-align: justify; hyphens: auto; -weasy-hyphens: auto; }' >> $@
+	@echo 'body { font-family: "Liberation Serif", "DejaVu Serif", serif; font-size: 10pt; line-height: 1.35; color: #000; column-count: 2; column-gap: 0.8cm; text-align: justify; hyphens: auto; }' >> $@
 	@echo 'h1 { column-span: all; font-size: 18pt; margin-top: 0; text-align: left; hyphens: none; }' >> $@
 	@echo 'h2 { column-span: all; font-size: 14pt; margin-top: 1.2em; border-bottom: 1px solid #ccc; text-align: left; hyphens: none; }' >> $@
 	@echo 'h3 { font-size: 12pt; margin-top: 1em; text-align: left; hyphens: none; }' >> $@
