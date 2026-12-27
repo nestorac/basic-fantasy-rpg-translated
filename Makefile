@@ -1,13 +1,17 @@
 # Makefile for generating PDF and web versions from Markdown sources
-# Discovers all */*.xx.md files (any language code) and builds HTML + PDF for each.
+# Discovers all */*.xx.md files under the manuals listed in manuals.txt
+# and builds HTML + PDF for each.
 # Requires: pandoc and weasyprint
 
 BUILD_DIR := build
 WEB_DIR := $(BUILD_DIR)/web
 PDF_DIR := $(BUILD_DIR)/pdf
 
-# All language-coded markdown files (e.g. spellcaster/spellcaster_options.en.md)
-MDS := $(wildcard */*.*.md)
+# List of manuals (directories) from manuals.txt
+MANUALS := $(shell cat manuals.txt 2>/dev/null | grep -v '^#' | grep -v '^$$')
+
+# All language-coded markdown files under the listed manuals
+MDS := $(foreach m,$(MANUALS),$(wildcard $(m)/*.*.md))
 
 .PHONY: all pdf web clean dirs help index css resources web-htmls pdf-htmls pdfs
 
@@ -18,13 +22,13 @@ dirs:
 
 css: $(WEB_DIR)/style.css $(PDF_DIR)/print.css
 
-# Generic resource copy: any img/ directories under source folders
+# Generic resource copy: any img/ directories under the listed manuals
 resources: dirs
-	@for d in */img; do \
-		if [ -d "$$d" ]; then \
+	@for m in $(MANUALS); do \
+		if [ -d "$$m/img" ]; then \
 			mkdir -p $(PDF_DIR)/img $(WEB_DIR)/img; \
-			cp -a "$$d/." $(PDF_DIR)/img/; \
-			cp -a "$$d/." $(WEB_DIR)/img/; \
+			cp -a "$$m/img/." $(PDF_DIR)/img/; \
+			cp -a "$$m/img/." $(WEB_DIR)/img/; \
 		fi; \
 	done
 
@@ -68,8 +72,11 @@ $(WEB_DIR)/index.html: dirs css
 	@echo '</ul>' >> $@
 	@echo '<p><small>Generated from Markdown sources. License: CC BY-SA.</small></p></body></html>' >> $@
 
-PANDOC_WEB_OPTS := --standalone --toc --toc-depth=2 --css=style.css --resource-path=.:thief-options-supplement:spellcaster
-PANDOC_PDF_HTML_OPTS := --standalone --toc --toc-depth=2 --css=print.css --resource-path=.:thief-options-supplement:spellcaster
+# Resource path: current dir plus all manuals
+RESOURCE_PATH := $(shell echo ". $(MANUALS)" | tr ' ' ':')
+
+PANDOC_WEB_OPTS := --standalone --toc --toc-depth=2 --css=style.css --resource-path=$(RESOURCE_PATH)
+PANDOC_PDF_HTML_OPTS := --standalone --toc --toc-depth=2 --css=print.css --resource-path=$(RESOURCE_PATH)
 
 web-htmls: dirs resources css
 	@for md in $(MDS); do \
@@ -106,5 +113,5 @@ clean:
 
 help:
 	@echo "Targets: all, pdf, web, clean, help"
-	@echo "Automatically builds HTML (web) and PDF for every */*.xx.md found."
+	@echo "Reads manuals from manuals.txt and builds HTML (web) and PDF for every *.xx.md under them."
 	@echo "Copies image resources so relative paths work."
