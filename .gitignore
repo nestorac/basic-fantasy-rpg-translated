@@ -1,5 +1,6 @@
 # Build outputs
 build/
+tmp/
 
 # OS files
 .DS_Store
