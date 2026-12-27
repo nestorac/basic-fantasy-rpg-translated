@@ -10,7 +10,7 @@ EN_MDS := $(wildcard */*.en.md)
 ES_MDS := $(wildcard */*.es.md)
 ALL_MDS := $(EN_MDS) $(ES_MDS)
 
-.PHONY: all pdf web clean dirs help index css
+.PHONY: all pdf web clean dirs help index css resources
 
 all: pdf web
 
@@ -18,6 +18,14 @@ dirs:
 	mkdir -p $(PDF_DIR) $(WEB_DIR)
 
 css: $(WEB_DIR)/style.css $(PDF_DIR)/print.css
+
+# Copy images and other resources so relative paths work in HTML/PDF
+resources: dirs
+	@if [ -d thief-options-supplement/img ]; then \
+		mkdir -p $(PDF_DIR)/img $(WEB_DIR)/img; \
+		cp -a thief-options-supplement/img/. $(PDF_DIR)/img/; \
+		cp -a thief-options-supplement/img/. $(WEB_DIR)/img/; \
+	fi
 
 $(WEB_DIR)/style.css:
 	@echo 'body { font-family: system-ui, -apple-system, sans-serif; max-width: 800px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #333; }' > $@
@@ -56,39 +64,39 @@ $(WEB_DIR)/index.html: dirs css
 	@echo '<li>Castellano (pending translation)</li></ul>' >> $@
 	@echo '<p><small>Generated from Markdown sources. License: CC BY-SA.</small></p></body></html>' >> $@
 
-PANDOC_WEB_OPTS := --standalone --toc --toc-depth=2 --css=style.css
-PANDOC_PDF_HTML_OPTS := --standalone --toc --toc-depth=2 --css=print.css
+PANDOC_WEB_OPTS := --standalone --toc --toc-depth=2 --css=style.css --resource-path=.:thief-options-supplement:spellcaster
+PANDOC_PDF_HTML_OPTS := --standalone --toc --toc-depth=2 --css=print.css --resource-path=.:thief-options-supplement:spellcaster
 
 # Explicit rules for known files (more reliable)
-$(WEB_DIR)/spellcaster_options.en.html: spellcaster/spellcaster_options.en.md $(WEB_DIR)/style.css | dirs
+$(WEB_DIR)/spellcaster_options.en.html: spellcaster/spellcaster_options.en.md $(WEB_DIR)/style.css | dirs resources
 	pandoc $< -o $@ $(PANDOC_WEB_OPTS) --metadata title="Spellcaster Options" --metadata lang=en
 
-$(WEB_DIR)/spellcaster_options.es.html: spellcaster/spellcaster_options.es.md $(WEB_DIR)/style.css | dirs
+$(WEB_DIR)/spellcaster_options.es.html: spellcaster/spellcaster_options.es.md $(WEB_DIR)/style.css | dirs resources
 	pandoc $< -o $@ $(PANDOC_WEB_OPTS) --metadata title="Opciones de Conjuradores" --metadata lang=es
 
-$(WEB_DIR)/thief-options-supplement.en.html: thief-options-supplement/thief-options-supplement.en.md $(WEB_DIR)/style.css | dirs
+$(WEB_DIR)/thief-options-supplement.en.html: thief-options-supplement/thief-options-supplement.en.md $(WEB_DIR)/style.css | dirs resources
 	pandoc $< -o $@ $(PANDOC_WEB_OPTS) --metadata title="Thief Options" --metadata lang=en
 
 # Spanish thief when it exists
 ifneq ($(wildcard thief-options-supplement/thief-options-supplement.es.md),)
-$(WEB_DIR)/thief-options-supplement.es.html: thief-options-supplement/thief-options-supplement.es.md $(WEB_DIR)/style.css | dirs
+$(WEB_DIR)/thief-options-supplement.es.html: thief-options-supplement/thief-options-supplement.es.md $(WEB_DIR)/style.css | dirs resources
 	pandoc $< -o $@ $(PANDOC_WEB_OPTS) --metadata title="Opciones del Ladrón" --metadata lang=es
 WEB_THIEF_ES := $(WEB_DIR)/thief-options-supplement.es.html
 else
 WEB_THIEF_ES :=
 endif
 
-$(PDF_DIR)/spellcaster_options.en.html: spellcaster/spellcaster_options.en.md $(PDF_DIR)/print.css | dirs
+$(PDF_DIR)/spellcaster_options.en.html: spellcaster/spellcaster_options.en.md $(PDF_DIR)/print.css | dirs resources
 	pandoc $< -o $@ $(PANDOC_PDF_HTML_OPTS) --metadata title="Spellcaster Options" --metadata lang=en
 
-$(PDF_DIR)/spellcaster_options.es.html: spellcaster/spellcaster_options.es.md $(PDF_DIR)/print.css | dirs
+$(PDF_DIR)/spellcaster_options.es.html: spellcaster/spellcaster_options.es.md $(PDF_DIR)/print.css | dirs resources
 	pandoc $< -o $@ $(PANDOC_PDF_HTML_OPTS) --metadata title="Opciones de Conjuradores" --metadata lang=es
 
-$(PDF_DIR)/thief-options-supplement.en.html: thief-options-supplement/thief-options-supplement.en.md $(PDF_DIR)/print.css | dirs
+$(PDF_DIR)/thief-options-supplement.en.html: thief-options-supplement/thief-options-supplement.en.md $(PDF_DIR)/print.css | dirs resources
 	pandoc $< -o $@ $(PANDOC_PDF_HTML_OPTS) --metadata title="Thief Options" --metadata lang=en
 
 ifneq ($(wildcard thief-options-supplement/thief-options-supplement.es.md),)
-$(PDF_DIR)/thief-options-supplement.es.html: thief-options-supplement/thief-options-supplement.es.md $(PDF_DIR)/print.css | dirs
+$(PDF_DIR)/thief-options-supplement.es.html: thief-options-supplement/thief-options-supplement.es.md $(PDF_DIR)/print.css | dirs resources
 	pandoc $< -o $@ $(PANDOC_PDF_HTML_OPTS) --metadata title="Opciones del Ladrón" --metadata lang=es
 PDF_THIEF_ES_HTML := $(PDF_DIR)/thief-options-supplement.es.html
 else
@@ -98,9 +106,9 @@ endif
 $(PDF_DIR)/%.pdf: $(PDF_DIR)/%.html
 	weasyprint $< $@
 
-web: dirs css index $(WEB_DIR)/spellcaster_options.en.html $(WEB_DIR)/spellcaster_options.es.html $(WEB_DIR)/thief-options-supplement.en.html $(WEB_THIEF_ES)
+web: dirs css index resources $(WEB_DIR)/spellcaster_options.en.html $(WEB_DIR)/spellcaster_options.es.html $(WEB_DIR)/thief-options-supplement.en.html $(WEB_THIEF_ES)
 
-pdf: dirs $(PDF_DIR)/spellcaster_options.en.pdf $(PDF_DIR)/spellcaster_options.es.pdf $(PDF_DIR)/thief-options-supplement.en.pdf $(patsubst %.html,%.pdf,$(PDF_THIEF_ES_HTML))
+pdf: dirs resources $(PDF_DIR)/spellcaster_options.en.pdf $(PDF_DIR)/spellcaster_options.es.pdf $(PDF_DIR)/thief-options-supplement.en.pdf $(patsubst %.html,%.pdf,$(PDF_THIEF_ES_HTML))
 
 clean:
 	rm -rf $(BUILD_DIR)
@@ -108,3 +116,4 @@ clean:
 help:
 	@echo "Targets: all, pdf, web, clean, help"
 	@echo "Builds available English and Spanish versions."
+	@echo "Copies image resources so relative paths work in PDF and web."
