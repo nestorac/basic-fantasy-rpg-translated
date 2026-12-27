@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-12-12 19:19+0100\n"
+"POT-Creation-Date: 2026-12-27 21:22+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -272,12 +272,16 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:65
-#, markdown-text
+#, markdown-text, no-wrap
 msgid ""
-"| | | | Spells | | | | --- | --- | --- | --- | --- | --- | | Level | "
-"Exp. Points | Hit Dice | 1 | 2 | 3 | | 1 | 0 | 1d4 | 1 | - | - | | 2 | 1,500 "
-"| 2d4 | 2 | - | - | | 3 | 4,000 | 3d4 | 2 | 1 | - | | 4 | 9,000 | 4d4 | 2 | "
-"2 | - | | 5 | 20,000 | 5d4 | 2 | 2 | 1 |"
+"|  |  |  | Spells |  |  |\n"
+"| --- | --- | --- | --- | --- | --- |\n"
+"| Level | Exp. Points | Hit Dice | 1 | 2 | 3 |\n"
+"| 1 | 0 | 1d4 | 1 | - | - |\n"
+"| 2 | 1,500 | 2d4 | 2 | - | - |\n"
+"| 3 | 4,000 | 3d4 | 2 | 1 | - |\n"
+"| 4 | 9,000 | 4d4 | 2 | 2 | - |\n"
+"| 5 | 20,000 | 5d4 | 2 | 2 | 1 |\n"
 msgstr ""
 
 #. type: Title ##
@@ -396,11 +400,21 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:101
-#, markdown-text
+#, markdown-text, no-wrap
 msgid ""
-"| Level | Target | | --- | --- | | 1 | 17 | | 2-3 | 16 | | 4-5 | 15 | | 6-7 "
-"| 14 | | 8-9 | 13 | | 10-11 | 12 | | 12-13 | 11 | | 14-15 | 10 | | 16-17 | 9 "
-"| | 18-19 | 8 | | 20 | 7 |"
+"| Level | Target |\n"
+"| --- | --- |\n"
+"| 1 | 17 |\n"
+"| 2-3 | 16 |\n"
+"| 4-5 | 15 |\n"
+"| 6-7 | 14 |\n"
+"| 8-9 | 13 |\n"
+"| 10-11 | 12 |\n"
+"| 12-13 | 11 |\n"
+"| 14-15 | 10 |\n"
+"| 16-17 | 9 |\n"
+"| 18-19 | 8 |\n"
+"| 20 | 7 |\n"
 msgstr ""
 
 #. type: Title ##
@@ -480,13 +494,17 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:129
-#, markdown-text
+#, markdown-text, no-wrap
 msgid ""
-"| Armor Type | Cost (gp) | Weight | AC | | --- | --- | --- | --- | | "
-"Magician's padded or quilted | 30 | 10 | 12 | | Magician's hide | 20 | 30 | "
-"13 | | Magician's leather | 40 | 15 | 13 | | Magician's studded leather | 60 "
-"| 25 | 14 | | Magician's ring mail | 50 | 30 | 14 | | Magician's brigandine "
-"| 160 | 30 | 15 | | Magician's chain mail | 120 | 40 | 15 |"
+"| Armor Type | Cost (gp) | Weight | AC |\n"
+"| --- | --- | --- | --- |\n"
+"| Magician's padded or quilted | 30 | 10 | 12 |\n"
+"| Magician's hide | 20 | 30 | 13 |\n"
+"| Magician's leather | 40 | 15 | 13 |\n"
+"| Magician's studded leather | 60 | 25 | 14 |\n"
+"| Magician's ring mail | 50 | 30 | 14 |\n"
+"| Magician's brigandine | 160 | 30 | 15 |\n"
+"| Magician's chain mail | 120 | 40 | 15 |\n"
 msgstr ""
 
 #. type: Title ##
@@ -528,12 +546,15 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:145
-#, markdown-text
+#, markdown-text, no-wrap
 msgid ""
-"| Intelligence | Bonus Spells | Bonus Cantrips | | --- | --- | --- | | 9-11 "
-"| No bonus spells | 0 | | 12 | No bonus spells | +1 | | 13-15 | 1 x 1st "
-"level spell | +1 | | 16-17 | 2 x 1st level spells | +2 | | 18 | 2 x 1st, 1 x "
-"2nd level spells | +3 |"
+"| Intelligence | Bonus Spells | Bonus Cantrips |\n"
+"| --- | --- | --- |\n"
+"| 9-11 | No bonus spells | 0 |\n"
+"| 12 | No bonus spells | +1 |\n"
+"| 13-15 | 1 x 1st level spell | +1 |\n"
+"| 16-17 | 2 x 1st level spells | +2 |\n"
+"| 18 | 2 x 1st, 1 x 2nd level spells | +3 |\n"
 msgstr ""
 
 #. type: Title ##
@@ -938,12 +959,14 @@ msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:238
+#: thief-options-supplement/thief-options-supplement.en.md:105
 #, markdown-text
 msgid "The full license text can be viewed at:"
 msgstr ""
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:240
+#: thief-options-supplement/thief-options-supplement.en.md:107
 #, markdown-text
 msgid "https://creativecommons.org/licenses/by-sa/4.0/"
 msgstr ""
@@ -970,4 +993,183 @@ msgstr ""
 #: spellcaster/spellcaster_options.en.md:247
 #, markdown-text
 msgid "Proofing:"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:15
+#, markdown-text, no-wrap
+msgid ""
+"+----------------------------------+----------------------------------+\n"
+"| **Thief Options**                | **Release **3****                |\n"
+"|                                  |                                  |\n"
+"|                                  | Copyright © 2009, 2023 Luigi     |\n"
+"|                                  | Castellani                       |\n"
+"|                                  |                                  |\n"
+"|                                  | All Rights Reserved -- CC BY-SA  |\n"
+"|                                  |                                  |\n"
+"|                                  | See last page for full license   |\n"
+"|                                  | information                      |\n"
+"+==================================+==================================+\n"
+"| **A Basic Fantasy RPG            |                                  |\n"
+"| Supplement**                     |                                  |\n"
+"+----------------------------------+----------------------------------+\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:17
+#, markdown-text, no-wrap
+msgid "****www.**basicfantasy.org**\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:19
+#, markdown-text
+msgid "INTRODUCTION"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:24
+#, markdown-text
+msgid ""
+"This supplement provides additional options for Thief-class characters for "
+"use with the Basic Fantasy Role-Playing Game rules. If you do not already "
+"have a copy of the **Basic Fantasy RPG Core Rules**, please visit the "
+"website and download a copy."
+msgstr ""
+
+#. type: Fenced div block ({})
+#: thief-options-supplement/thief-options-supplement.en.md:25
+#, no-wrap
+msgid ""
+"Absolute Limit of Ability\n"
+"\n"
+"The rules which follow detail various adjustments to Thief abilities.\n"
+"However, regardless of any adjustments, no Thief ability may be higher\n"
+"than 99%.\n"
+"\n"
+"Effects of Armor\n"
+"\n"
+"This variant allows Thieves to use any kind of armor or shield, but\n"
+"applies adjustments to their Thief abilities based on what sort of armor\n"
+"is employed. Leather armor is the \"default\" type of armor, and applies\n"
+"no bonus or penalty to a Thief wearing such armor. Otherwise:\n"
+"\n"
+"- wearing no armor imparts a 10% bonus\n"
+"- wearing chain imparts a 20% penalty\n"
+"- wearing plate imparts a 40% penalty\n"
+"- wearing a shield imparts 10% penalty (cumulative with other penalties\n"
+"  above).\n"
+"\n"
+"Ability Bonus or Penalty Adjustments\n"
+"\n"
+"Each Thief ability is governed by an ability score (as given below). Add\n"
+"to each Thief ability the relevant ability score modifier times five\n"
+"(i.e. +1 gives +5%, +2 gives +10%, and so on).\n"
+"\n"
+"The dominant ability scores for Thief abilities are as follows:\n"
+"\n"
+"  ----------------------------------------- -------------------\n"
+"  **Thief Abilities**                       **Ability Score**\n"
+"  Open Locks, Pick Pockets, Move Silently   Dexterity\n"
+"  Remove Traps, Hide                        Intelligence\n"
+"  Listen                                    Wisdom\n"
+"  Climb                                     Strength\n"
+"  ----------------------------------------- -------------------\n"
+"\n"
+"Sneak Attack Adjustment\n"
+"\n"
+"To increase the effectiveness of high-level Thief characters, the GM may\n"
+"wish to grant triple Sneak Attack damage to Thieves of 9th and higher\n"
+"level.\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:69
+#, markdown-text
+msgid "Racial Adjustments"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:75
+#, markdown-text
+msgid ""
+"Characters of differing races may have differing proficiency at the various "
+"Thief abilities. To represent this, the following table may be used. Note "
+"that this table includes both **Basic Fantasy RPG Core Rules** races as well "
+"as races from the gnome and half-human Supplements."
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:77
+#, markdown-text, no-wrap
+msgid ""
+"  **Race**    **Pick Pockets**   **Open Locks**   **Remove Traps**   **Move "
+"Silently**   **Hide**   **Listen**   **Climb**\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:85
+#, markdown-text, no-wrap
+msgid ""
+"  Dwarf                          +5               +5                                                "
+"+5           -10\n"
+"  Elf                            -5               -5                 +5                  "
+"+5         +5           \n"
+"  Halfling    +5                                                     +5                  "
+"+5         +5           -15\n"
+"  Gnome       +5                 +5                                                      "
+"+5         +5           -5\n"
+"  Half-Elf                                                           +5                  "
+"+5         +5           \n"
+"  Half-Orc                                        +5                                                "
+"+5           +5\n"
+"  Half-Ogre   -5                 -5               -5                 -5                  "
+"-5         +5           +15\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:87
+#, markdown-text, no-wrap
+msgid "**Thief Options**\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:89
+#, markdown-text, no-wrap
+msgid "**A Basic Fantasy Supplement**\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:91
+#, markdown-text, no-wrap
+msgid "**Copyright © 2009, 2023 Luigi Castellani -- All Rights Reserved**\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:93
+#, markdown-text, no-wrap
+msgid "**Release **3****\n"
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:103
+#, markdown-text
+msgid ""
+"![](img/thief.png){width=\"1in\" height=\"0.3535in\"}All textual materials "
+"in this document, as well as all maps, floorplans, diagrams, charts, and "
+"forms included herein, are distributed under the terms of the **Creative "
+"Commons Attribution-ShareAlike 4.0 International License**. Most other "
+"artwork presented is property of the original artist and is used with "
+"permission. Note that you may not publish or otherwise distribute this work "
+"as is without permission of the original artists; you must remove all "
+"non-licensed artwork before doing so."
+msgstr ""
+
+#. type: Plain text
+#: thief-options-supplement/thief-options-supplement.en.md:110
+#, markdown-text, no-wrap
+msgid ""
+"> Artwork: Luigi Castellani\n"
+">\n"
+"> Proofing: James Lemon\n"
 msgstr ""
