@@ -6,3 +6,4 @@ Es un experimento para facilitar la traducción de los manuales.
 # Commands to translate
 
 > po4a po4a.cfg
+> poedit
