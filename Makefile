@@ -42,16 +42,16 @@ $(WEB_DIR)/style.css:
 
 $(PDF_DIR)/print.css:
 	@echo '@page { size: A4; margin: 1cm; }' > $@
-	@echo 'body { font-family: "Liberation Serif", "DejaVu Serif", serif; font-size: 10pt; line-height: 1.35; color: #000; column-count: 2; column-gap: 0.8cm; }' >> $@
-	@echo 'h1 { column-span: all; font-size: 18pt; margin-top: 0; }' >> $@
-	@echo 'h2 { column-span: all; font-size: 14pt; margin-top: 1.2em; border-bottom: 1px solid #ccc; }' >> $@
-	@echo 'h3 { font-size: 12pt; margin-top: 1em; }' >> $@
-	@echo 'table { border-collapse: collapse; width: 100%; margin: 0.6em 0; font-size: 9pt; break-inside: avoid; }' >> $@
+	@echo 'body { font-family: "Liberation Serif", "DejaVu Serif", serif; font-size: 10pt; line-height: 1.35; color: #000; column-count: 2; column-gap: 0.8cm; text-align: justify; hyphens: auto; -weasy-hyphens: auto; }' >> $@
+	@echo 'h1 { column-span: all; font-size: 18pt; margin-top: 0; text-align: left; hyphens: none; }' >> $@
+	@echo 'h2 { column-span: all; font-size: 14pt; margin-top: 1.2em; border-bottom: 1px solid #ccc; text-align: left; hyphens: none; }' >> $@
+	@echo 'h3 { font-size: 12pt; margin-top: 1em; text-align: left; hyphens: none; }' >> $@
+	@echo 'table { border-collapse: collapse; width: 100%; margin: 0.6em 0; font-size: 9pt; break-inside: avoid; text-align: left; hyphens: none; }' >> $@
 	@echo 'th, td { border: 1px solid #666; padding: 0.25em 0.4em; text-align: left; }' >> $@
 	@echo 'th { background: #eee; }' >> $@
 	@echo 'ul, ol { margin: 0.4em 0; padding-left: 1.2em; }' >> $@
 	@echo 'p { margin: 0.4em 0; }' >> $@
-	@echo 'nav, .toc { column-span: all; margin-bottom: 1em; }' >> $@
+	@echo 'nav, .toc { column-span: all; margin-bottom: 1em; text-align: left; hyphens: none; }' >> $@
 
 # Resource path for pandoc (current dir + manuals)
 RESOURCE_PATH := $(shell echo ". $(MANUALS)" | tr ' ' ':')
@@ -111,4 +111,4 @@ clean:
 help:
 	@echo "Targets: all, pdf, web, clean, help"
 	@echo "For each manual in manuals.txt, for each language MD (*.xx.md):"
-	@echo "  generates PDF (WeasyPrint, A4, 1cm margins, two columns) and HTML."
+	@echo "  generates PDF (WeasyPrint, A4, 1cm margins, two columns, justified + hyphenated) and HTML."
