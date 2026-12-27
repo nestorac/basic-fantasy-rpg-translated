@@ -1,10 +1,8 @@
 # Makefile for generating PDF and web versions from Markdown sources
 # For each manual listed in manuals.txt, for each language MD (*.xx.md):
-#   - PDF is generated directly with pandoc + xelatex (A4, 1cm margins)
+#   - PDF is generated via intermediate HTML + WeasyPrint (A4, 1cm margins, two columns)
 #   - HTML is generated with pandoc
-# Requires: pandoc and a LaTeX engine (xelatex recommended)
-# Note: two-column layout is disabled because longtable (used by pandoc for tables)
-# is incompatible with the twocolumn document class option.
+# Requires: pandoc and weasyprint
 
 BUILD_DIR := build
 WEB_DIR := $(BUILD_DIR)/web
@@ -20,13 +18,14 @@ all: pdf web
 dirs:
 	mkdir -p $(PDF_DIR) $(WEB_DIR)
 
-css: $(WEB_DIR)/style.css
+css: $(WEB_DIR)/style.css $(PDF_DIR)/print.css
 
 # Copy image resources from each manual so relative paths work
 resources: dirs
 	@for m in $(MANUALS); do \
 		if [ -d "$$m/img" ]; then \
-			mkdir -p $(WEB_DIR)/img; \
+			mkdir -p $(PDF_DIR)/img $(WEB_DIR)/img; \
+			cp -a "$$m/img/." $(PDF_DIR)/img/; \
 			cp -a "$$m/img/." $(WEB_DIR)/img/; \
 		fi; \
 	done
@@ -41,14 +40,24 @@ $(WEB_DIR)/style.css:
 	@echo 'pre { background: #f4f4f4; padding: 1rem; overflow-x: auto; }' >> $@
 	@echo 'a { color: #0066cc; }' >> $@
 
+$(PDF_DIR)/print.css:
+	@echo '@page { size: A4; margin: 1cm; }' > $@
+	@echo 'body { font-family: "Liberation Serif", "DejaVu Serif", serif; font-size: 10pt; line-height: 1.35; color: #000; column-count: 2; column-gap: 0.8cm; }' >> $@
+	@echo 'h1 { column-span: all; font-size: 18pt; margin-top: 0; }' >> $@
+	@echo 'h2 { column-span: all; font-size: 14pt; margin-top: 1.2em; border-bottom: 1px solid #ccc; }' >> $@
+	@echo 'h3 { font-size: 12pt; margin-top: 1em; }' >> $@
+	@echo 'table { border-collapse: collapse; width: 100%; margin: 0.6em 0; font-size: 9pt; break-inside: avoid; }' >> $@
+	@echo 'th, td { border: 1px solid #666; padding: 0.25em 0.4em; text-align: left; }' >> $@
+	@echo 'th { background: #eee; }' >> $@
+	@echo 'ul, ol { margin: 0.4em 0; padding-left: 1.2em; }' >> $@
+	@echo 'p { margin: 0.4em 0; }' >> $@
+	@echo 'nav, .toc { column-span: all; margin-bottom: 1em; }' >> $@
+
 # Resource path for pandoc (current dir + manuals)
 RESOURCE_PATH := $(shell echo ". $(MANUALS)" | tr ' ' ':')
 
 PANDOC_WEB_OPTS := --standalone --toc --toc-depth=2 --css=style.css --resource-path=$(RESOURCE_PATH)
-PANDOC_PDF_OPTS := --toc --toc-depth=2 --pdf-engine=xelatex \
-	-V papersize=a4 \
-	-V geometry:margin=1cm \
-	--resource-path=$(RESOURCE_PATH)
+PANDOC_PDF_HTML_OPTS := --standalone --toc --toc-depth=2 --css=print.css --resource-path=$(RESOURCE_PATH)
 
 # Generate everything: for each manual, for each language MD
 pdf web: dirs resources css
@@ -61,9 +70,11 @@ pdf web: dirs resources css
 			title=$$(head -n 30 "$$md" | grep -m1 '^# ' | sed 's/^# //' || echo "$$base"); \
 			echo "  Language: $$lang ($$base)"; \
 			\
-			# PDF (direct MD → PDF with xelatex) \
+			# PDF (via intermediate HTML + WeasyPrint) \
 			echo "    -> PDF"; \
-			pandoc "$$md" -o $(PDF_DIR)/$$base.pdf $(PANDOC_PDF_OPTS) --metadata title="$$title" --metadata lang=$$lang; \
+			pandoc "$$md" -o $(PDF_DIR)/$$base.html $(PANDOC_PDF_HTML_OPTS) --metadata title="$$title" --metadata lang=$$lang; \
+			weasyprint $(PDF_DIR)/$$base.html $(PDF_DIR)/$$base.pdf; \
+			rm -f $(PDF_DIR)/$$base.html; \
 			\
 			# Web HTML \
 			echo "    -> HTML"; \
@@ -99,4 +110,4 @@ clean:
 help:
 	@echo "Targets: all, pdf, web, clean, help"
 	@echo "For each manual in manuals.txt, for each language MD (*.xx.md):"
-	@echo "  generates PDF (A4, 1cm margins) and HTML directly from that MD."
+	@echo "  generates PDF (WeasyPrint, A4, 1cm margins, two columns) and HTML."
