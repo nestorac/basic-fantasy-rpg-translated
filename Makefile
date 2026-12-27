@@ -57,7 +57,8 @@ $(PDF_DIR)/print.css:
 RESOURCE_PATH := $(shell echo ". $(MANUALS)" | tr ' ' ':')
 
 PANDOC_WEB_OPTS := --standalone --toc --toc-depth=2 --css=style.css --resource-path=$(RESOURCE_PATH)
-PANDOC_PDF_HTML_OPTS := --standalone --toc --toc-depth=2 --css=print.css --resource-path=$(RESOURCE_PATH)
+# No --toc for PDF intermediate HTML: accented Spanish headings produce broken anchors
+PANDOC_PDF_HTML_OPTS := --standalone --css=print.css --resource-path=$(RESOURCE_PATH)
 
 # Generate everything: for each manual, for each language MD
 pdf web: dirs resources css
