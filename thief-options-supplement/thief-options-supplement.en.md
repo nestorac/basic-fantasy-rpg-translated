@@ -91,7 +91,7 @@ Supplements.
 
 **Release **3****
 
-![](Pictures/100000010000012C0000006A5E49E94B5B9C7E4A.png){width="1in"
+![](img/thief.png){width="1in"
 height="0.3535in"}All textual materials in this document, as well as all
 maps, floorplans, diagrams, charts, and forms included herein, are
 distributed under the terms of the **Creative Commons
@@ -108,6 +108,3 @@ https://creativecommons.org/licenses/by-sa/4.0/
 > Artwork: Luigi Castellani
 >
 > Proofing: James Lemon
->
-> ![](Pictures/10000000000004B0000005F86F97F7DAE8865E72.png){width="3.4in"
-> height="4.3291in"}
