@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2026-12-27 21:36+0100\n"
-"PO-Revision-Date: 2026-12-27 21:36+0100\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-12-27 21:56+0100\n"
+"Last-Translator: Grok\n"
 "Language-Team: none\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
@@ -20,13 +20,13 @@ msgstr ""
 #: spellcaster/spellcaster_options.en.md:238
 #: thief-options-supplement/thief-options-supplement.en.md:105
 msgid "The full license text can be viewed at:"
-msgstr ""
+msgstr "El texto completo de la licencia se puede consultar en:"
 
 #. type: Plain text
 #: spellcaster/spellcaster_options.en.md:240
 #: thief-options-supplement/thief-options-supplement.en.md:107
 msgid "https://creativecommons.org/licenses/by-sa/4.0/"
-msgstr ""
+msgstr "https://creativecommons.org/licenses/by-sa/4.0/"
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:15
@@ -47,17 +47,31 @@ msgid ""
 "| Supplement**                     |                                  |\n"
 "+----------------------------------+----------------------------------+\n"
 msgstr ""
+"+----------------------------------+----------------------------------+\n"
+"| **Opciones de Ladrón**            | **Edición **3****                 |\n"
+"|                                  |                                  |\n"
+"|                                  | Copyright © 2009, 2023 Luigi     |\n"
+"|                                  | Castellani                       |\n"
+"|                                  |                                  |\n"
+"|                                  | Todos los derechos reservados -- CC BY-SA  |\n"
+"|                                  |                                  |\n"
+"|                                  | Ver la última página para la     |\n"
+"|                                  | información completa de la licencia |\n"
+"+==================================+==================================+\n"
+"| **Un suplemento de Basic Fantasy |                                  |\n"
+"| RPG**                            |                                  |\n"
+"+----------------------------------+----------------------------------+\n"
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:17
 #, no-wrap
 msgid "****www.**basicfantasy.org**\n"
-msgstr ""
+msgstr "****www.**basicfantasy.org**\n"
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:19
 msgid "INTRODUCTION"
-msgstr ""
+msgstr "INTRODUCCIÓN"
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:24
@@ -67,6 +81,10 @@ msgid ""
 "have a copy of the **Basic Fantasy RPG Core Rules**, please visit the "
 "website and download a copy."
 msgstr ""
+"Este suplemento proporciona opciones adicionales para personajes de la clase "
+"Ladrón para usar con las reglas del juego de rol Basic Fantasy. Si aún no "
+"tienes una copia de las **Reglas Básicas de Basic Fantasy RPG**, visita el "
+"sitio web y descarga una copia."
 
 #. type: Fenced div block ({})
 #: thief-options-supplement/thief-options-supplement.en.md:25
@@ -113,11 +131,50 @@ msgid ""
 "wish to grant triple Sneak Attack damage to Thieves of 9th and higher\n"
 "level.\n"
 msgstr ""
+"Límite Absoluto de Habilidad\n"
+"\n"
+"Las reglas que siguen detallan varios ajustes a las habilidades de Ladrón.\n"
+"Sin embargo, independientemente de cualquier ajuste, ninguna habilidad de Ladrón puede ser superior\n"
+"al 99%.\n"
+"\n"
+"Efectos de la Armadura\n"
+"\n"
+"Esta variante permite a los Ladrones usar cualquier tipo de armadura o escudo, pero\n"
+"aplica ajustes a sus habilidades de Ladrón según el tipo de armadura\n"
+"empleado. La armadura de cuero es el tipo de armadura \"predeterminado\", y no aplica\n"
+"ningún bonificador ni penalización a un Ladrón que la lleve. En caso contrario:\n"
+"\n"
+"- no llevar armadura otorga un bonificador del 10%\n"
+"- llevar cota de malla otorga una penalización del 20%\n"
+"- llevar armadura de placas otorga una penalización del 40%\n"
+"- llevar un escudo otorga una penalización del 10% (acumulable con las otras penalizaciones\n"
+"  anteriores).\n"
+"\n"
+"Ajustes de Bonificador o Penalización por Característica\n"
+"\n"
+"Cada habilidad de Ladrón está gobernada por una puntuación de característica (como se indica a continuación). Suma\n"
+"a cada habilidad de Ladrón el modificador de la puntuación de característica relevante multiplicado por cinco\n"
+"(es decir, +1 otorga +5%, +2 otorga +10%, y así sucesivamente).\n"
+"\n"
+"Las puntuaciones de característica dominantes para las habilidades de Ladrón son las siguientes:\n"
+"\n"
+"  ----------------------------------------- -------------------\n"
+"  **Habilidades de Ladrón**                **Puntuación de Característica**\n"
+"  Abrir Cerraduras, Robar Bolsillos, Moverse en Silencio   Destreza\n"
+"  Desactivar Trampas, Esconderse            Inteligencia\n"
+"  Escuchar                                  Sabiduría\n"
+"  Trepar                                    Fuerza\n"
+"  ----------------------------------------- -------------------\n"
+"\n"
+"Ajuste de Ataque Furtivo\n"
+"\n"
+"Para aumentar la efectividad de los personajes Ladrón de alto nivel, el DJ puede\n"
+"desear otorgar triple daño de Ataque Furtivo a los Ladrones de nivel 9 o superior.\n"
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:69
 msgid "Racial Adjustments"
-msgstr ""
+msgstr "Ajustes Raciales"
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:75
@@ -127,12 +184,16 @@ msgid ""
 "that this table includes both **Basic Fantasy RPG Core Rules** races as well "
 "as races from the gnome and half-human Supplements."
 msgstr ""
+"Los personajes de distintas razas pueden tener diferente destreza en las diversas "
+"habilidades de Ladrón. Para representar esto, se puede usar la siguiente tabla. Ten en cuenta "
+"que esta tabla incluye tanto las razas de las **Reglas Básicas de Basic Fantasy RPG** como "
+"las razas de los suplementos de gnomos y semihumanos."
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:77
 #, no-wrap
 msgid "  **Race**    **Pick Pockets**   **Open Locks**   **Remove Traps**   **Move Silently**   **Hide**   **Listen**   **Climb**\n"
-msgstr ""
+msgstr "  **Raza**    **Robar Bolsillos**   **Abrir Cerraduras**   **Desactivar Trampas**   **Moverse en Silencio**   **Esconderse**   **Escuchar**   **Trepar**\n"
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:85
@@ -146,30 +207,37 @@ msgid ""
 "  Half-Orc                                        +5                                                +5           +5\n"
 "  Half-Ogre   -5                 -5               -5                 -5                  -5         +5           +15\n"
 msgstr ""
+"  Enano                          +5               +5                                                +5           -10\n"
+"  Elfo                            -5               -5                 +5                  +5         +5           \n"
+"  Mediano     +5                                                     +5                  +5         +5           -15\n"
+"  Gnomo       +5                 +5                                                      +5         +5           -5\n"
+"  Semielfo                                                           +5                  +5         +5           \n"
+"  Semiorco                                        +5                                                +5           +5\n"
+"  Semiogro    -5                 -5               -5                 -5                  -5         +5           +15\n"
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:87
 #, no-wrap
 msgid "**Thief Options**\n"
-msgstr ""
+msgstr "**Opciones de Ladrón**\n"
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:89
 #, no-wrap
 msgid "**A Basic Fantasy Supplement**\n"
-msgstr ""
+msgstr "**Un suplemento de Basic Fantasy**\n"
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:91
 #, no-wrap
 msgid "**Copyright © 2009, 2023 Luigi Castellani -- All Rights Reserved**\n"
-msgstr ""
+msgstr "**Copyright © 2009, 2023 Luigi Castellani -- Todos los derechos reservados**\n"
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:93
 #, no-wrap
 msgid "**Release **3****\n"
-msgstr ""
+msgstr "**Edición **3****\n"
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:103
@@ -183,6 +251,14 @@ msgid ""
 "as is without permission of the original artists; you must remove all non-"
 "licensed artwork before doing so."
 msgstr ""
+"![](img/thief.png){width=\"1in\" height=\"0.3535in\"}Todos los materiales textuales "
+"de este documento, así como todos los mapas, planos, diagramas, tablas y "
+"formularios incluidos, se distribuyen bajo los términos de la **Licencia "
+"Creative Commons Atribución-CompartirIgual 4.0 Internacional**. La mayoría del "
+"resto de ilustraciones presentadas son propiedad del artista original y se usan con "
+"permiso. Ten en cuenta que no puedes publicar o distribuir esta obra "
+"tal cual sin permiso de los artistas originales; debes eliminar todo el arte "
+"no licenciado antes de hacerlo."
 
 #. type: Plain text
 #: thief-options-supplement/thief-options-supplement.en.md:110
@@ -192,3 +268,6 @@ msgid ""
 ">\n"
 "> Proofing: James Lemon\n"
 msgstr ""
+"> Ilustraciones: Luigi Castellani\n"
+">\n"
+"> Revisión: James Lemon\n"
